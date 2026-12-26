@@ -16,75 +16,106 @@ jobs:
   sign:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    env:
-      VERSION: ${{ inputs.version }}
-      GH_TOKEN: ${{ github.token }}
-      GH_REPO: ${{ github.repository }}
     steps:
       - uses: actions/setup-node@v7
         with:
           node-version: 22
-      - name: Get the files from the draft
-        run: |
-          [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "::error::Write the version as 0.9.15"; exit 1; }
-          mkdir files
-          gh release download "v$VERSION" --dir files
-          gh release view "v$VERSION" --json body --jq .body > notes.md
-      - name: Sign them and write latest.json
+      - name: Find the release, sign its files and add latest.json
         env:
+          VERSION: ${{ inputs.version }}
+          GH_TOKEN: ${{ github.token }}
           TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
           TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
         run: |
           cat > sign.mjs <<'SCRIPT'
           import { execFileSync } from 'node:child_process'
-          import { existsSync, readFileSync, writeFileSync } from 'node:fs'
-          import { join, resolve } from 'node:path'
+          import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+          import { resolve } from 'node:path'
 
           const TAURI_CLI = '@tauri-apps/cli@2.13.1'
           // The public key in the app (plugins.updater.pubkey in tauri.conf.json).
           const PUBLIC_KEY =
             'dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEVERDVBOUM2NjNFQTIyOUQKUldTZEl1cGp4cW5WN1pFWk9lbzkyNmxGYVRtdTcyNXRRQkQvdGE3RWVkUVhOM1NYbmVIMzVjdzgK'
-          const [version, dir, notesFile] = process.argv.slice(2)
-          if (!process.env.TAURI_SIGNING_PRIVATE_KEY) {
-            console.error('The secret TAURI_SIGNING_PRIVATE_KEY is missing. Add it under Settings, Secrets and variables, Actions.')
+          const { GH_TOKEN, GITHUB_REPOSITORY: repo, GITHUB_API_URL: api = 'https://api.github.com' } = process.env
+          const version = process.env.VERSION.trim().replace(/^v/i, '')
+          const tag = `v${version}`
+
+          const fail = (message) => {
+            console.log(`::error::${message.replaceAll('\n', '%0A')}`)
             process.exit(1)
           }
+          if (!/^\d+\.\d+\.\d+$/.test(version)) fail('Write the version as 0.9.15')
+          if (!process.env.TAURI_SIGNING_PRIVATE_KEY) fail('The secret TAURI_SIGNING_PRIVATE_KEY is missing. Add it under Settings, Secrets and variables, Actions.')
 
+          async function github(url, options = {}) {
+            const res = await fetch(url.startsWith('http') ? url : `${api}/repos/${repo}${url}`, {
+              ...options,
+              headers: { Authorization: `Bearer ${GH_TOKEN}`, Accept: 'application/vnd.github+json', ...options.headers },
+            })
+            if (!res.ok) fail(`GitHub answered ${res.status} to ${options.method ?? 'GET'} ${new URL(res.url).pathname}: ${(await res.text()).slice(0, 300)}`)
+            return res
+          }
+
+          // ---- Find the release. A draft whose tag was left out or written another way is found by its files.
+          const files = {
+            'linux-x86_64': `PlatIndex_${version}_amd64.AppImage`,
+            'windows-x86_64': `PlatIndex_${version}_x64-setup.exe`,
+          }
+          const releases = await (await github('/releases?per_page=100')).json()
+          const describe = (r) => `"${r.name || 'no title'}", tag ${r.tag_name || 'none'}, ${r.draft ? 'draft' : 'published'}, files: ${r.assets.map((a) => a.name).join(', ') || 'none'}`
+          console.log(`Releases here: ${releases.length}`)
+          for (const r of releases) console.log(`- ${describe(r)}`)
+          const hasFile = (r) => r.assets.some((a) => Object.values(files).includes(a.name))
+          const matches = releases.filter((r) => r.tag_name === tag)
+          const found = matches.length ? matches : releases.filter((r) => r.draft && hasFile(r))
+          if (!found.length) {
+            fail(
+              releases.length
+                ? `No release for ${version}. This is what is here:\n${releases.map(describe).join('\n')}`
+                : 'There is no release here, not even a draft. Make it under Releases, Draft a new release, and press Save draft.',
+            )
+          }
+          if (found.length > 1) fail(`More than one release for ${version}. Delete the extra ones:\n${found.map(describe).join('\n')}`)
+          const release = found[0]
+          const missing = Object.values(files).filter((name) => !release.assets.some((a) => a.name === name && a.state === 'uploaded'))
+          if (missing.length) fail(`The release has no ${missing.join(' and no ')}. It has: ${release.assets.map((a) => a.name).join(', ') || 'no files'}. Add what is missing, save the draft and run this again.`)
+
+          // ---- Sign.
           // A key pasted with a line break at the end still works.
           const env = {
             ...process.env,
             TAURI_SIGNING_PRIVATE_KEY: process.env.TAURI_SIGNING_PRIVATE_KEY.replace(/\s/g, ''),
             TAURI_SIGNING_PRIVATE_KEY_PASSWORD: (process.env.TAURI_SIGNING_PRIVATE_KEY_PASSWORD ?? '').replace(/[\r\n]+$/, ''),
           }
+          delete env.GH_TOKEN
           // Both keys and signatures carry the id of their key pair: bytes 2 to 10 of the second line.
           const keyId = (text) => Buffer.from(Buffer.from(text, 'base64').toString().split('\n')[1], 'base64').subarray(2, 10).toString('hex')
-
-          const files = {
-            'linux-x86_64': `PlatIndex_${version}_amd64.AppImage`,
-            'windows-x86_64': `PlatIndex_${version}_x64-setup.exe`,
-          }
+          mkdirSync('files', { recursive: true })
           const platforms = {}
           for (const [platform, name] of Object.entries(files)) {
-            const file = resolve(dir, name)
-            if (!existsSync(file)) {
-              console.error(`The draft has no ${name}.`)
-              process.exit(1)
+            const file = resolve('files', name)
+            const asset = release.assets.find((a) => a.name === name)
+            writeFileSync(file, Buffer.from(await (await github(asset.url, { headers: { Accept: 'application/octet-stream' } })).arrayBuffer()))
+            try {
+              execFileSync('npx', ['--yes', TAURI_CLI, 'signer', 'sign', '--app-version', version, file], { env, stdio: ['ignore', 'ignore', 'inherit'] })
+            } catch {
+              fail('Signing failed; the lines above say why. Usually one of the two secrets is not right: save both again.')
             }
-            execFileSync('npx', ['--yes', TAURI_CLI, 'signer', 'sign', '--app-version', version, file], { env, stdio: ['ignore', 'ignore', 'inherit'] })
             const signature = readFileSync(`${file}.sig`, 'utf8').trim()
-            if (keyId(signature) !== keyId(PUBLIC_KEY)) {
-              console.error('The secret holds another key than the one the app knows. Nothing was changed.')
-              process.exit(1)
-            }
-            platforms[platform] = {
-              url: `https://github.com/${process.env.GH_REPO}/releases/download/v${version}/${name}`,
-              signature,
-            }
+            if (keyId(signature) !== keyId(PUBLIC_KEY)) fail('The secret holds another key than the one the app knows. Nothing was changed.')
+            platforms[platform] = { url: `https://github.com/${repo}/releases/download/${tag}/${name}`, signature }
           }
-          const notes = readFileSync(notesFile, 'utf8').replaceAll('\r', '').trim()
-          writeFileSync(join(dir, 'latest.json'), `${JSON.stringify({ version, notes, pub_date: new Date().toISOString(), platforms }, null, 2)}\n`)
-          console.log(`Signed ${version} for ${Object.keys(platforms).join(' and ')}.`)
+
+          // ---- Add latest.json. The addresses in it need the tag, so a draft gets the right one.
+          if (release.tag_name !== tag) {
+            console.log(`Setting the draft's tag to ${tag}`)
+            await github(`/releases/${release.id}`, { method: 'PATCH', body: JSON.stringify({ tag_name: tag }) })
+          }
+          const notes = (release.body ?? '').replaceAll('\r', '').trim()
+          const list = `${JSON.stringify({ version, notes, pub_date: new Date().toISOString(), platforms }, null, 2)}\n`
+          const old = release.assets.find((a) => a.name === 'latest.json')
+          if (old) await github(`/releases/assets/${old.id}`, { method: 'DELETE' })
+          await github(`${release.upload_url.replace(/\{.*$/, '')}?name=latest.json`, { method: 'POST', body: list, headers: { 'Content-Type': 'application/json' } })
+          console.log(`Signed ${version} for ${Object.keys(platforms).join(' and ')} and added latest.json.${release.draft ? ' Now publish the draft.' : ''}`)
           SCRIPT
-          node sign.mjs "$VERSION" files notes.md
-      - name: Add latest.json to the draft
-        run: gh release upload "v$VERSION" files/latest.json --clobber
+          node sign.mjs
