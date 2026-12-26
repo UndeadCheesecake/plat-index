@@ -62,12 +62,12 @@ you have, which you still need, and where to get them.
 | Tab | What's in it |
 |---|---|
 | **World** | Cycle timers, sortie, arbitration, alerts, events, Archon Hunt, Nightwave, void fissures, invasions, bounties, Archimedea, and Baro's full stock while he is here |
-| **Tracker** | Daily and weekly checklists that clear themselves at reset, plus entries of your own |
+| **Tracker** | Daily and weekly checklists that clear themselves at reset: sortie, Archon Hunt, Netracells, Iron Wake, Steel Path honors and more, plus entries of your own |
 | **Archon Shards** | Every weekly shard source, with ticks and a counter |
 | **1999 Calendar** | The whole season, day by day |
-| **Quests** | Every quest in story order, in chronological order or as a quick list, with spoilers hidden until you want them |
+| **Quests** | Every quest in story order, in chronological order or as a quick list, with the story of later quests hidden until you turn on Spoilers |
 | **Circuit** | This week's Warframes and Incarnon weapons, and the weeks ahead |
-| **Timed Vendors** | Weekly stock such as Coda and Tenet weapons, with marks for what you bought |
+| **Timed Vendors** | What Baro, Darvo, Teshin, Varzia and Natahgasa sell right now, and what Acrithis can offer, with countdowns. Click an item to mark it bought; the mark clears when the stock changes |
 
 **Alarms:** get a desktop notification when a favorite fissure, arbitration or reward shows up, or when a cycle
 changes, such as night falling on the Plains.
