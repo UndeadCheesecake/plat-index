@@ -1,6 +1,6 @@
 # Plat Index
 
-A free desktop app for Warframe players: live world state, warframe.market prices, relics and an
+A free, vibe-coded, desktop app for Warframe players: live world state, warframe.market prices, relics and an
 inventory list read from your own screen.
 
 **[Download the newest version](../../releases/latest)**
