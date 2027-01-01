@@ -1,0 +1,128 @@
+{
+ "Eidolon Teralyst (Capture)": [
+  {
+   "name": "Arcane Tempo",
+   "chance": 15.68
+  },
+  {
+   "name": "Arcane Warmth",
+   "chance": 12.05
+  },
+  {
+   "name": "Arcane Momentum",
+   "chance": 12.05
+  },
+  {
+   "name": "Arcane Nullifier",
+   "chance": 12.05
+  },
+  {
+   "name": "Arcane Consequence",
+   "chance": 12.05
+  },
+  {
+   "name": "Arcane Ice",
+   "chance": 12.05
+  },
+  {
+   "name": "Arcane Resistance",
+   "chance": 6.02
+  },
+  {
+   "name": "Arcane Healing",
+   "chance": 6.02
+  },
+  {
+   "name": "Arcane Deflection",
+   "chance": 6.02
+  },
+  {
+   "name": "Arcane Victory",
+   "chance": 6.02
+  }
+ ],
+ "Eidolon Gantulyst (Capture)": [
+  {
+   "name": "Arcane Strike",
+   "chance": 14.63
+  },
+  {
+   "name": "Arcane Awakening",
+   "chance": 14.63
+  },
+  {
+   "name": "Arcane Guardian",
+   "chance": 11.92
+  },
+  {
+   "name": "Arcane Acceleration",
+   "chance": 9.25
+  },
+  {
+   "name": "Arcane Eruption",
+   "chance": 9.25
+  },
+  {
+   "name": "Arcane Phantasm",
+   "chance": 9.25
+  },
+  {
+   "name": "Arcane Agility",
+   "chance": 9.25
+  },
+  {
+   "name": "Arcane Precision",
+   "chance": 5.92
+  },
+  {
+   "name": "Arcane Ultimatum",
+   "chance": 5.29
+  },
+  {
+   "name": "Arcane Pulse",
+   "chance": 5.29
+  },
+  {
+   "name": "Arcane Aegis",
+   "chance": 5.29
+  }
+ ],
+ "Eidolon Hydrolyst (Capture)": [
+  {
+   "name": "Arcane Trickery",
+   "chance": 20.24
+  },
+  {
+   "name": "Arcane Velocity",
+   "chance": 16.79
+  },
+  {
+   "name": "Arcane Rage",
+   "chance": 12.74
+  },
+  {
+   "name": "Arcane Arachne",
+   "chance": 12.74
+  },
+  {
+   "name": "Arcane Fury",
+   "chance": 11.24
+  },
+  {
+   "name": "Arcane Avenger",
+   "chance": 11.24
+  },
+  {
+   "name": "Arcane Grace",
+   "chance": 5.0
+  },
+  {
+   "name": "Arcane Energize",
+   "chance": 5.0
+  },
+  {
+   "name": "Arcane Barrier",
+   "chance": 5.0
+  }
+ ]
+}

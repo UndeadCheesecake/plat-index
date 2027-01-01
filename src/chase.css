@@ -1,0 +1,90 @@
+/* The Chase tab. Kept in its own file next to chase.tsx. */
+
+.chase-intro { margin: 0 0 12px; }
+.chase-layout { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 18px; align-items: start; }
+@media (max-width: 900px) { .chase-layout { grid-template-columns: 1fr; } }
+.chase-side { display: flex; flex-direction: column; gap: 8px; }
+.chase-kind { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin: 6px 2px 0; }
+.chase-empty { margin: 4px 2px; }
+
+.chase .input, .chase-detail .input, .chase-search { width: 100%; box-sizing: border-box; padding: 7px 10px; border-radius: 8px; border: 1px solid var(--line); background: rgba(10, 14, 22, 0.8); color: var(--text); font: inherit; font-size: 14px; }
+.chase-search:focus, .chase-detail .input:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
+
+.chase-add { position: relative; }
+.chase-dropdown { position: absolute; top: calc(100% + 4px); left: 0; right: 0; z-index: 20; max-height: 360px; overflow-y: auto; background: var(--panel-solid); border: 1px solid rgba(214, 178, 96, 0.4); border-radius: 10px; padding: 6px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); }
+.chase-dd-group { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); padding: 6px 8px 2px; }
+.chase-dd-option { display: flex; width: 100%; justify-content: space-between; gap: 10px; padding: 6px 8px; border: none; border-radius: 7px; background: none; color: var(--text); cursor: pointer; text-align: left; font-size: 14px; }
+.chase-dd-option.hl { background: var(--panel-2); }
+.chase-dd-none { padding: 6px 8px; }
+
+.chase-row { display: grid; grid-template-columns: 38px 1fr; gap: 10px; align-items: center; padding: 10px 12px; border-radius: 10px; background: var(--panel); border: 1px solid var(--line); color: var(--text); cursor: pointer; text-align: left; font: inherit; }
+.chase-row:hover { background: var(--panel-2); }
+.chase-row.active { border-color: rgba(214, 178, 96, 0.55); background: var(--panel-2); }
+.chase-row-text { display: flex; flex-direction: column; min-width: 0; }
+.chase-row-title { font-weight: 600; font-size: 14px; line-height: 1.25; }
+.chase-row-sub { font-size: 12.5px; color: var(--muted); }
+.chase-bar { display: block; height: 5px; border-radius: 3px; background: rgba(120, 140, 180, 0.18); margin-top: 5px; overflow: hidden; }
+.chase-bar i { display: block; height: 100%; background: var(--gold); border-radius: 3px; }
+
+.chase-thumb { width: 38px; height: 38px; display: inline-grid; place-items: center; border-radius: 9px; overflow: hidden; background: rgba(10, 14, 22, 0.5); }
+.chase-thumb.big { width: 56px; height: 56px; border-radius: 12px; }
+.chase-initials { display: grid; place-items: center; width: 100%; height: 100%; font-weight: 700; font-size: 14px; color: #14110a; background: linear-gradient(135deg, #d9b766, #8a6a2a); }
+.chase-initials.syn { background: linear-gradient(135deg, #4aa3df, #26407a); color: #e6e9ef; }
+.chase-thumb.big .chase-initials { font-size: 20px; }
+
+.chase-detail { padding: 18px 20px; overflow: visible; }
+.chase-head { display: flex; gap: 14px; align-items: center; }
+.chase-head-text { flex: 1; min-width: 0; }
+.chase-head h2 { font-size: 20px; }
+.btn.sm { padding: 3px 10px; font-size: 13px; }
+
+.chase-stats { display: flex; gap: 10px; margin: 14px 0 4px; flex-wrap: wrap; }
+.chase-stat, .chase-target { display: flex; flex-direction: column; padding: 9px 14px; border: 1px solid var(--line); border-radius: 10px; background: rgba(10, 14, 22, 0.5); }
+.chase-stat b { font-size: 18px; line-height: 1.2; }
+.chase-stat span { font-size: 12.5px; color: var(--muted); }
+.chase-target .input { width: 90px; margin-top: 2px; }
+.chase-stat .amber { color: var(--amber); }
+.chase-stat .gold, .chase-detail .gold { color: var(--gold); }
+
+.chase-note { margin-top: 12px; border: 1px dashed rgba(240, 164, 58, 0.45); background: rgba(240, 164, 58, 0.06); border-radius: 10px; padding: 9px 12px; font-size: 13.5px; }
+.chase-note b { color: var(--amber); }
+
+.chase-sec { margin-top: 18px; }
+.chase-sec h3 { font-size: 15px; margin-bottom: 8px; display: flex; align-items: baseline; gap: 8px; }
+.chase-sec h3 .muted { font-weight: 400; }
+.chase-table { font-size: 14px; }
+.chase-table td { vertical-align: top; }
+.chase-table .num { font-variant-numeric: tabular-nums; }
+.chase-table .green { color: var(--green); }
+.chase-table .red { color: var(--red); }
+.chase-table tr.watched td { background: rgba(214, 178, 96, 0.05); }
+.chase-src { font-size: 13px; color: var(--muted); }
+.chase-src b { color: var(--text); font-weight: 500; }
+.chase-foot { margin-top: 6px; }
+.chase-credit { margin-top: 16px; }
+
+.chase-pill { display: inline-block; font-size: 12px; padding: 1px 8px; margin-left: 6px; border-radius: 20px; border: 1px solid var(--line); white-space: nowrap; }
+td > .chase-pill:first-child { margin-left: 0; }
+.chase-pill.ok { color: var(--green); border-color: rgba(95, 211, 141, 0.4); background: rgba(95, 211, 141, 0.08); }
+.chase-pill.bp { color: var(--gold); border-color: rgba(214, 178, 96, 0.45); background: rgba(214, 178, 96, 0.08); }
+.chase-pill.no { color: var(--red); border-color: rgba(229, 103, 95, 0.45); background: rgba(229, 103, 95, 0.08); }
+
+.chase-edit { display: flex; gap: 12px; flex-wrap: wrap; align-items: end; margin-top: 8px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: rgba(10, 14, 22, 0.45); }
+.chase-edit label { display: flex; flex-direction: column; gap: 3px; }
+.chase-edit .input { width: 160px; }
+
+.chase-grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 1100px) { .chase-grid2 { grid-template-columns: 1fr; } }
+.chase-card { border: 1px solid var(--line); border-radius: 10px; background: rgba(10, 14, 22, 0.5); padding: 12px 14px; }
+.chase-card h3 { margin-bottom: 6px; }
+.chase-list { margin: 0; padding-left: 18px; font-size: 13.5px; color: var(--muted); }
+.chase-list li { margin: 2px 0; }
+.chase-alarm { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 3px 0; }
+.chase-toggle { display: inline-flex; gap: 8px; align-items: center; cursor: pointer; }
+.chase-toggle input { accent-color: var(--gold); width: 16px; height: 16px; }
+.chase-scan { display: flex; flex-direction: column; gap: 6px; }
+.chase-scan-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.chase-scan p { margin: 0; }
+.chase-steps { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 3px; }
+.chase-tabs-read { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
+.chase-tabs-read b { color: var(--text); }

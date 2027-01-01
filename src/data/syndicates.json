@@ -1,0 +1,517 @@
+[
+ {
+  "id": "ostron",
+  "name": "Ostron",
+  "aliases": [
+   "Ostron",
+   "Ostrons"
+  ],
+  "place": "Cetus, Earth",
+  "ranks": [
+   "Neutral",
+   "Offworlder",
+   "Visitor",
+   "Trusted",
+   "Surah",
+   "Kin"
+  ],
+  "max": [
+   5000,
+   22000,
+   44000,
+   70000,
+   99000,
+   132000
+  ],
+  "earn": [
+   "Konzu bounties in the Plains of Eidolon",
+   "Fish to Fisher Hai-Luk, gems and ore to Old Man Suumbaat",
+   "Wildlife captures for Master Teasonai"
+  ],
+  "bounties": "Ostrons",
+  "alarms": [
+   "cetus:night",
+   "cetus:day"
+  ]
+ },
+ {
+  "id": "quills",
+  "name": "The Quills",
+  "aliases": [
+   "The Quills",
+   "Quills"
+  ],
+  "place": "Cetus, Earth",
+  "ranks": [
+   "Neutral",
+   "Mote",
+   "Observer",
+   "Adherent",
+   "Instrument",
+   "Architect"
+  ],
+  "max": [
+   5000,
+   22000,
+   44000,
+   70000,
+   99000,
+   132000
+  ],
+  "earn": [
+   "Eidolon Shards to Onkko (Eidolons come out at Plains night)",
+   "Built and maxed Amps"
+  ],
+  "alarms": [
+   "cetus:night"
+  ]
+ },
+ {
+  "id": "solaris",
+  "name": "Solaris United",
+  "aliases": [
+   "Solaris United"
+  ],
+  "place": "Fortuna, Venus",
+  "ranks": [
+   "Neutral",
+   "Outworlder",
+   "Rapscallion",
+   "Doer",
+   "Cove",
+   "Old Mate"
+  ],
+  "max": [
+   5000,
+   22000,
+   44000,
+   70000,
+   99000,
+   132000
+  ],
+  "earn": [
+   "Eudico bounties in the Orb Vallis",
+   "Servofish parts to The Business, gems and ore to Smokefinger",
+   "Wildlife captures for The Business"
+  ],
+  "bounties": "Solaris United",
+  "alarms": [
+   "vallis:warm",
+   "vallis:cold"
+  ]
+ },
+ {
+  "id": "vox",
+  "name": "Vox Solaris",
+  "aliases": [
+   "Vox Solaris"
+  ],
+  "place": "Fortuna, Venus",
+  "ranks": [
+   "Neutral",
+   "Operative",
+   "Agent",
+   "Hand",
+   "Instrument",
+   "Shadow"
+  ],
+  "max": [
+   5000,
+   22000,
+   44000,
+   70000,
+   99000,
+   132000
+  ],
+  "earn": [
+   "Toroids to Little Duck (Calda, Sola, Vega from the Orb Vallis, Crisma and Lazulite rarer)",
+   "Profit-Taker and Exploiter Orb heists give Toroids"
+  ],
+  "alarms": [
+   "vallis:warm",
+   "vallis:cold"
+  ]
+ },
+ {
+  "id": "ventkids",
+  "name": "Ventkids",
+  "aliases": [
+   "Ventkids"
+  ],
+  "place": "Fortuna, Venus",
+  "ranks": [
+   "Neutral",
+   "Glinty",
+   "Whozit",
+   "Proper Felon",
+   "Primo",
+   "Logical"
+  ],
+  "max": [
+   5000,
+   22000,
+   44000,
+   70000,
+   99000,
+   132000
+  ],
+  "earn": [
+   "K-Drive races and tricks in the Orb Vallis and the Plains"
+  ]
+ },
+ {
+  "id": "entrati",
+  "name": "Entrati",
+  "aliases": [
+   "Entrati"
+  ],
+  "place": "Necralisk, Deimos",
+  "ranks": [
+   "Neutral",
+   "Stranger",
+   "Acquaintance",
+   "Associate",
+   "Friend",
+   "Family"
+  ],
+  "max": [
+   5000,
+   22000,
+   44000,
+   70000,
+   99000,
+   132000
+  ],
+  "earn": [
+   "Mother bounties in the Cambion Drift",
+   "Tokens to Grandmother (from fish, gems and wildlife traded to Son, Daughter and Otak)"
+  ],
+  "bounties": "Entrati",
+  "alarms": [
+   "cambion:fass",
+   "cambion:vome"
+  ]
+ },
+ {
+  "id": "necraloid",
+  "name": "Necraloid",
+  "aliases": [
+   "Necraloid"
+  ],
+  "place": "Necralisk, Deimos",
+  "ranks": [
+   "Neutral",
+   "Clearance Agnesis",
+   "Clearance Modus",
+   "Clearance Odima"
+  ],
+  "max": [
+   5000,
+   22000,
+   44000,
+   70000
+  ],
+  "earn": [
+   "Orokin Orientation and Ballistics Matrices from Isolation Vaults, traded to Loid"
+  ]
+ },
+ {
+  "id": "holdfasts",
+  "name": "The Holdfasts",
+  "aliases": [
+   "The Holdfasts",
+   "Holdfasts"
+  ],
+  "place": "Zariman Ten Zero",
+  "ranks": [
+   "Neutral",
+   "Fallen",
+   "Watcher",
+   "Guardian",
+   "Seraph",
+   "Angel"
+  ],
+  "max": [
+   5000,
+   22000,
+   44000,
+   70000,
+   99000,
+   132000
+  ],
+  "earn": [
+   "Quinn bounties on the Zariman",
+   "Zariman missions (Void Angels and Void Flood)"
+  ],
+  "oracle": "ZarimanSyndicate",
+  "alarms": [
+   "zariman:corpus",
+   "zariman:grineer"
+  ]
+ },
+ {
+  "id": "cavia",
+  "name": "Cavia",
+  "aliases": [
+   "Cavia"
+  ],
+  "place": "Sanctum Anatomica, Deimos",
+  "ranks": [
+   "Neutral",
+   "Assistant",
+   "Researcher",
+   "Colleague",
+   "Scholar",
+   "Illuminate"
+  ],
+  "max": [
+   5000,
+   22000,
+   44000,
+   70000,
+   99000,
+   132000
+  ],
+  "earn": [
+   "Bird 3 bounties in Albrecht's Laboratories",
+   "Missions in the Laboratories"
+  ],
+  "oracle": "EntratiLabSyndicate"
+ },
+ {
+  "id": "hex",
+  "name": "The Hex",
+  "aliases": [
+   "The Hex",
+   "Hex"
+  ],
+  "place": "Höllvania Central Mall",
+  "ranks": [
+   "Neutral",
+   "Leftovers",
+   "Fresh Slice",
+   "2-For-1",
+   "Hot & Fresh",
+   "Pizza Party"
+  ],
+  "max": [
+   5000,
+   22000,
+   44000,
+   70000,
+   99000,
+   132000
+  ],
+  "earn": [
+   "Hex bounties in Höllvania",
+   "Höllvania missions"
+  ],
+  "oracle": "HexSyndicate"
+ },
+ {
+  "id": "steel",
+  "name": "Steel Meridian",
+  "aliases": [
+   "Steel Meridian"
+  ],
+  "place": "Faction syndicate",
+  "ranks": [
+   "Initiation",
+   "Brave",
+   "Valiant",
+   "Defender",
+   "Protector",
+   "General"
+  ],
+  "max": [
+   5000,
+   22000,
+   44000,
+   70000,
+   99000,
+   132000
+  ],
+  "earn": [
+   "Missions with the syndicate's sigil equipped",
+   "Syndicate missions on the day's nodes",
+   "Syndicate Medallions"
+  ],
+  "missions": "Steel Meridian",
+  "negRanks": [
+   "Outcast",
+   "Enemy"
+  ]
+ },
+ {
+  "id": "hexis",
+  "name": "Arbiters of Hexis",
+  "aliases": [
+   "Arbiters of Hexis",
+   "Arbiters"
+  ],
+  "place": "Faction syndicate",
+  "ranks": [
+   "Initiation",
+   "Principled",
+   "Authentic",
+   "Lawful",
+   "Crusader",
+   "Maxim"
+  ],
+  "max": [
+   5000,
+   22000,
+   44000,
+   70000,
+   99000,
+   132000
+  ],
+  "earn": [
+   "Missions with the syndicate's sigil equipped",
+   "Syndicate missions on the day's nodes",
+   "Syndicate Medallions"
+  ],
+  "missions": "Arbiters of Hexis",
+  "negRanks": [
+   "Deceiver",
+   "Fraud"
+  ]
+ },
+ {
+  "id": "suda",
+  "name": "Cephalon Suda",
+  "aliases": [
+   "Cephalon Suda"
+  ],
+  "place": "Faction syndicate",
+  "ranks": [
+   "Initiation",
+   "Competent",
+   "Intriguing",
+   "Intelligent",
+   "Wise",
+   "Genius"
+  ],
+  "max": [
+   5000,
+   22000,
+   44000,
+   70000,
+   99000,
+   132000
+  ],
+  "earn": [
+   "Missions with the syndicate's sigil equipped",
+   "Syndicate missions on the day's nodes",
+   "Syndicate Medallions"
+  ],
+  "missions": "Cephalon Suda",
+  "negRanks": [
+   "Debris",
+   "Waste"
+  ]
+ },
+ {
+  "id": "perrin",
+  "name": "The Perrin Sequence",
+  "aliases": [
+   "The Perrin Sequence",
+   "Perrin Sequence"
+  ],
+  "place": "Faction syndicate",
+  "ranks": [
+   "Initiation",
+   "Associate",
+   "Senior Associate",
+   "Executive",
+   "Senior Executive",
+   "Partner"
+  ],
+  "max": [
+   5000,
+   22000,
+   44000,
+   70000,
+   99000,
+   132000
+  ],
+  "earn": [
+   "Missions with the syndicate's sigil equipped",
+   "Syndicate missions on the day's nodes",
+   "Syndicate Medallions"
+  ],
+  "missions": "The Perrin Sequence",
+  "negRanks": [
+   "Liability",
+   "Write-Off"
+  ]
+ },
+ {
+  "id": "veil",
+  "name": "Red Veil",
+  "aliases": [
+   "Red Veil"
+  ],
+  "place": "Faction syndicate",
+  "ranks": [
+   "Initiation",
+   "Respected",
+   "Honored",
+   "Esteemed",
+   "Revered",
+   "Exalted"
+  ],
+  "max": [
+   5000,
+   22000,
+   44000,
+   70000,
+   99000,
+   132000
+  ],
+  "earn": [
+   "Missions with the syndicate's sigil equipped",
+   "Syndicate missions on the day's nodes",
+   "Syndicate Medallions"
+  ],
+  "missions": "Red Veil",
+  "negRanks": [
+   "Suspect",
+   "Corrupt"
+  ]
+ },
+ {
+  "id": "loka",
+  "name": "New Loka",
+  "aliases": [
+   "New Loka"
+  ],
+  "place": "Faction syndicate",
+  "ranks": [
+   "Initiation",
+   "Humane",
+   "Bountiful",
+   "Benevolent",
+   "Pure",
+   "Flawless"
+  ],
+  "max": [
+   5000,
+   22000,
+   44000,
+   70000,
+   99000,
+   132000
+  ],
+  "earn": [
+   "Missions with the syndicate's sigil equipped",
+   "Syndicate missions on the day's nodes",
+   "Syndicate Medallions"
+  ],
+  "missions": "New Loka",
+  "negRanks": [
+   "Condemned",
+   "Exiled"
+  ]
+ }
+]

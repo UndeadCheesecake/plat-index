@@ -45,7 +45,7 @@ and set your status. Nothing is posted or changed unless you press a button.
 ### Plat Farm
 
 What farmable things sell for right now: Eidolon, Zariman and Sanctum Anatomica arcanes, Galvanized and
-Archon mods, Baro's stock, Spy rewards per run, syndicate offerings per 1,000 standing, and Varzia's relics
+Archon mods, Baro's stock, Spy and Sabotage rewards per run, syndicate offerings per 1,000 standing, and Varzia's relics
 per Aya. You can add a list of your own.
 
 ![The Plat Farm tab](images/plat-farm.jpg)
@@ -192,13 +192,24 @@ report through first.
 - **Pictures and some vendor stock:** Digital Extremes, WFCD, browse.wf and the
   [Warframe wiki](https://wiki.warframe.com/)
 
-Thank you to everyone who keeps these running. Their licenses, and those of the software inside the app, are in
-`THIRD_PARTY_NOTICES.txt`, which comes with it.
+Thank you to everyone who keeps these running. [CREDITS.md](CREDITS.md) names them all, and
+[THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt), which comes with the app, has their licenses.
+
+## Source code
+
+Everything the app is made of is in this repository: the window in `src` (TypeScript and React), the part that
+reads the screen and fetches the data in `src-tauri` (Rust, with [Tauri](https://tauri.app/)).
+[docs/development.md](docs/development.md) says how it works and how to build it, and
+[CHANGELOG.md](CHANGELOG.md) what changed in each version.
 
 ## Legal
 
 Plat Index is an unofficial, non-commercial fan project. Digital Extremes doesn't make, endorse or approve it.
 Warframe, its names and its pictures belong to Digital Extremes Ltd. The app isn't connected to warframe.market
 either.
+
+Plat Index's own code is under the [GNU General Public License, version 3](LICENSE): you may use, read, change
+and share it, and what you share must stay open under the same license. That doesn't cover Warframe's names,
+texts and artwork, or the data and models from others; [CREDITS.md](CREDITS.md) says what belongs to whom.
 
 The prices in the pictures above are examples and change all the time.

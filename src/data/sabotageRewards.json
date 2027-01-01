@@ -1,0 +1,502 @@
+[
+ {
+  "id": "naeglar",
+  "title": "Naeglar",
+  "sabotage": true,
+  "nodes": [
+   "Naeglar (Eris)"
+  ],
+  "rotations": {
+   "A": [
+    {
+     "name": "3,000 Credits Cache",
+     "chance": 33.34
+    },
+    {
+     "name": "200 Endo",
+     "chance": 33.34
+    },
+    {
+     "name": "1000X Nano Spores",
+     "chance": 16.67
+    },
+    {
+     "name": "Thief's Wit",
+     "chance": 16.67
+    }
+   ],
+   "B": [
+    {
+     "name": "5,000 Credits Cache",
+     "chance": 30.98
+    },
+    {
+     "name": "300 Endo",
+     "chance": 15.49
+    },
+    {
+     "name": "350X Plastids",
+     "chance": 15.49
+    },
+    {
+     "name": "3X Mutagen Sample",
+     "chance": 15.49
+    },
+    {
+     "name": "Contagious Spread",
+     "chance": 5.64
+    },
+    {
+     "name": "Pathogen Rounds",
+     "chance": 5.64
+    },
+    {
+     "name": "Infected Clip",
+     "chance": 5.64
+    },
+    {
+     "name": "Fever Strike",
+     "chance": 5.64
+    }
+   ],
+   "C": [
+    {
+     "name": "Neurodes",
+     "chance": 15.49
+    },
+    {
+     "name": "2X Neurodes",
+     "chance": 15.49
+    },
+    {
+     "name": "400 Endo",
+     "chance": 35.49
+    },
+    {
+     "name": "Enemy Sense",
+     "chance": 15.49
+    },
+    {
+     "name": "Mutalist Alad V Nav Coordinate",
+     "chance": 4.51
+    },
+    {
+     "name": "High Voltage",
+     "chance": 4.51
+    },
+    {
+     "name": "Shell Shock",
+     "chance": 4.51
+    },
+    {
+     "name": "Firestorm",
+     "chance": 4.51
+    }
+   ]
+  }
+ },
+ {
+  "id": "cervantes",
+  "title": "Cervantes",
+  "sabotage": true,
+  "nodes": [
+   "Cervantes (Earth)"
+  ],
+  "rotations": {
+   "A": [
+    {
+     "name": "2,500 Credits Cache",
+     "chance": 100.0
+    }
+   ],
+   "B": [
+    {
+     "name": "300X Ferrite",
+     "chance": 12.18
+    },
+    {
+     "name": "150X Rubedo",
+     "chance": 12.18
+    },
+    {
+     "name": "Detonite Ampule",
+     "chance": 12.18
+    },
+    {
+     "name": "100 Endo",
+     "chance": 24.36
+    },
+    {
+     "name": "3,000 Credits Cache",
+     "chance": 24.36
+    },
+    {
+     "name": "Neurodes",
+     "chance": 12.18
+    },
+    {
+     "name": "Kubrow Egg",
+     "chance": 2.58
+    }
+   ],
+   "C": [
+    {
+     "name": "Health Restore (Large)",
+     "chance": 30.2
+    },
+    {
+     "name": "200 Endo",
+     "chance": 30.2
+    },
+    {
+     "name": "Neurodes",
+     "chance": 15.1
+    },
+    {
+     "name": "Bite",
+     "chance": 3.67
+    },
+    {
+     "name": "Link Fiber",
+     "chance": 3.67
+    },
+    {
+     "name": "Link Vitality",
+     "chance": 3.67
+    },
+    {
+     "name": "Link Redirection",
+     "chance": 3.67
+    },
+    {
+     "name": "Maul",
+     "chance": 3.67
+    },
+    {
+     "name": "Hastened Deflection",
+     "chance": 3.67
+    },
+    {
+     "name": "Forma Blueprint",
+     "chance": 2.0
+    },
+    {
+     "name": "Forma",
+     "chance": 0.5
+    }
+   ]
+  }
+ },
+ {
+  "id": "marduk",
+  "title": "Marduk",
+  "sabotage": true,
+  "nodes": [
+   "Marduk (Void)"
+  ],
+  "rotations": {
+   "A": [
+    {
+     "name": "10,000 Credits Cache",
+     "chance": 100.0
+    }
+   ],
+   "B": [
+    {
+     "name": "400 Endo",
+     "chance": 54.49
+    },
+    {
+     "name": "400X Circuits",
+     "chance": 15.18
+    },
+    {
+     "name": "400X Rubedo",
+     "chance": 15.18
+    },
+    {
+     "name": "300X Plastids",
+     "chance": 15.18
+    }
+   ],
+   "C": [
+    {
+     "name": "600 Endo",
+     "chance": 55.0
+    },
+    {
+     "name": "Neurodes",
+     "chance": 25.29
+    },
+    {
+     "name": "2X Orokin Cell",
+     "chance": 4.42
+    },
+    {
+     "name": "2X Gallium",
+     "chance": 4.42
+    },
+    {
+     "name": "Argon Crystal",
+     "chance": 4.42
+    },
+    {
+     "name": "Bullet Dance",
+     "chance": 4.42
+    },
+    {
+     "name": "Nitain Extract",
+     "chance": 1.01
+    },
+    {
+     "name": "Xiphos Avionics Blueprint",
+     "chance": 1.01
+    }
+   ],
+   "End": [
+    {
+     "name": "Neo C7 Relic",
+     "chance": 5.88
+    },
+    {
+     "name": "Neo C12 Relic",
+     "chance": 5.88
+    },
+    {
+     "name": "Neo Y2 Relic",
+     "chance": 5.88
+    },
+    {
+     "name": "Neo A17 Relic",
+     "chance": 5.88
+    },
+    {
+     "name": "Neo K10 Relic",
+     "chance": 11.76
+    },
+    {
+     "name": "Neo R6 Relic",
+     "chance": 5.88
+    },
+    {
+     "name": "Axi A25 Relic",
+     "chance": 5.88
+    },
+    {
+     "name": "Axi K13 Relic",
+     "chance": 5.88
+    },
+    {
+     "name": "Axi V14 Relic",
+     "chance": 5.88
+    },
+    {
+     "name": "Axi C12 Relic",
+     "chance": 5.88
+    },
+    {
+     "name": "Axi A24 Relic",
+     "chance": 5.88
+    },
+    {
+     "name": "Axi C13 Relic",
+     "chance": 5.88
+    },
+    {
+     "name": "Axi K14 Relic",
+     "chance": 5.88
+    },
+    {
+     "name": "Axi C14 Relic",
+     "chance": 5.88
+    },
+    {
+     "name": "Aya",
+     "chance": 11.76
+    }
+   ]
+  }
+ },
+ {
+  "id": "stribog",
+  "title": "Stribog",
+  "sabotage": true,
+  "nodes": [
+   "Stribog (Void)"
+  ],
+  "rotations": {
+   "A": [
+    {
+     "name": "5,000 Credits Cache",
+     "chance": 99.99
+    }
+   ],
+   "B": [
+    {
+     "name": "400 Endo",
+     "chance": 62.08
+    },
+    {
+     "name": "400X Circuits",
+     "chance": 12.65
+    },
+    {
+     "name": "400X Rubedo",
+     "chance": 12.65
+    },
+    {
+     "name": "300X Plastids",
+     "chance": 12.65
+    }
+   ],
+   "C": [
+    {
+     "name": "600 Endo",
+     "chance": 60.31
+    },
+    {
+     "name": "Neurodes",
+     "chance": 18.88
+    },
+    {
+     "name": "2X Orokin Cell",
+     "chance": 3.67
+    },
+    {
+     "name": "2X Gallium",
+     "chance": 3.67
+    },
+    {
+     "name": "2X Neurodes",
+     "chance": 3.67
+    },
+    {
+     "name": "Argon Crystal",
+     "chance": 3.67
+    },
+    {
+     "name": "Bullet Dance",
+     "chance": 3.67
+    },
+    {
+     "name": "Nitain Extract",
+     "chance": 2.0
+    },
+    {
+     "name": "Xiphos Avionics Blueprint",
+     "chance": 0.5
+    }
+   ],
+   "End": [
+    {
+     "name": "Lith P10 Relic",
+     "chance": 6.25
+    },
+    {
+     "name": "Lith V12 Relic",
+     "chance": 12.5
+    },
+    {
+     "name": "Lith G15 Relic",
+     "chance": 6.25
+    },
+    {
+     "name": "Lith S19 Relic",
+     "chance": 6.25
+    },
+    {
+     "name": "Lith A14 Relic",
+     "chance": 6.25
+    },
+    {
+     "name": "Lith R6 Relic",
+     "chance": 6.25
+    },
+    {
+     "name": "Meso Y2 Relic",
+     "chance": 6.25
+    },
+    {
+     "name": "Meso K9 Relic",
+     "chance": 6.25
+    },
+    {
+     "name": "Meso S16 Relic",
+     "chance": 6.25
+    },
+    {
+     "name": "Meso V18 Relic",
+     "chance": 6.25
+    },
+    {
+     "name": "Meso V13 Relic",
+     "chance": 6.25
+    },
+    {
+     "name": "Meso A12 Relic",
+     "chance": 6.25
+    },
+    {
+     "name": "Meso D10 Relic",
+     "chance": 6.25
+    },
+    {
+     "name": "Meso V21 Relic",
+     "chance": 6.25
+    },
+    {
+     "name": "Aya",
+     "chance": 6.25
+    }
+   ]
+  }
+ },
+ {
+  "id": "galilea",
+  "title": "Galilea",
+  "sabotage": true,
+  "nodes": [
+   "Galilea (Jupiter)"
+  ],
+  "rotations": {
+   "End": [
+    {
+     "name": "Glacial Edge",
+     "chance": 25.81
+    },
+    {
+     "name": "Conductive Blade",
+     "chance": 25.81
+    },
+    {
+     "name": "Tempered Blade",
+     "chance": 25.81
+    },
+    {
+     "name": "Meteor Crash",
+     "chance": 3.76
+    },
+    {
+     "name": "Nebula Bore",
+     "chance": 3.76
+    },
+    {
+     "name": "Astral Slash",
+     "chance": 3.76
+    },
+    {
+     "name": "Comet Blast",
+     "chance": 3.76
+    },
+    {
+     "name": "Quasar Drill",
+     "chance": 3.76
+    },
+    {
+     "name": "Zodiac Shred",
+     "chance": 3.76
+    }
+   ]
+  }
+ }
+]

@@ -1,0 +1,10 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "bundle": {
+    "resources": {
+      "resources/ocr/text-detection.onnx": "ocr/text-detection.onnx",
+      "resources/ocr/text-recognition.onnx": "ocr/text-recognition.onnx",
+      "target/x86_64-pc-windows-gnu/release/WebView2Loader.dll": "WebView2Loader.dll"
+    }
+  }
+}

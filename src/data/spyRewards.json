@@ -1,0 +1,1065 @@
+[
+ {
+  "id": "tier1",
+  "title": "Tier 1",
+  "nodes": [
+   "Suisei (Mercury)",
+   "Vesper (Venus)",
+   "Unda (Venus)",
+   "Cambria (Earth)",
+   "Arval (Mars)",
+   "Hapke (Ceres)",
+   "Grildrig (Phobos)",
+   "Shklovsky (Phobos)"
+  ],
+  "rotations": {
+   "A": [
+    {
+     "name": "Reflection",
+     "chance": 14.29
+    },
+    {
+     "name": "Reflex Guard",
+     "chance": 14.29
+    },
+    {
+     "name": "Parry",
+     "chance": 14.29
+    }
+   ],
+   "B": [
+    {
+     "name": "Lith P10 Relic",
+     "chance": 14.29
+    },
+    {
+     "name": "Lith V12 Relic",
+     "chance": 14.29
+    },
+    {
+     "name": "Lith G15 Relic",
+     "chance": 14.29
+    },
+    {
+     "name": "Lith S19 Relic",
+     "chance": 14.29
+    },
+    {
+     "name": "Lith A14 Relic",
+     "chance": 14.29
+    },
+    {
+     "name": "Lith S18 Relic",
+     "chance": 14.29
+    },
+    {
+     "name": "Lith R6 Relic",
+     "chance": 14.29
+    }
+   ],
+   "C": [
+    {
+     "name": "Master Key",
+     "chance": 8.6
+    },
+    {
+     "name": "Reflection",
+     "chance": 8.6
+    },
+    {
+     "name": "Parry",
+     "chance": 8.6
+    },
+    {
+     "name": "Heavy Impact",
+     "chance": 8.6
+    },
+    {
+     "name": "Serration",
+     "chance": 8.6
+    },
+    {
+     "name": "Hornet Strike",
+     "chance": 8.6
+    },
+    {
+     "name": "Metal Auger",
+     "chance": 8.6
+    },
+    {
+     "name": "Volcanic Edge",
+     "chance": 8.6
+    },
+    {
+     "name": "Vicious Frost",
+     "chance": 8.6
+    }
+   ]
+  }
+ },
+ {
+  "id": "tier2",
+  "title": "Tier 2",
+  "nodes": [
+   "Amalthea (Jupiter)",
+   "Dione (Saturn)",
+   "Aegaeon (Saturn)",
+   "Bode (Ceres)",
+   "Valac (Europa)"
+  ],
+  "rotations": {
+   "A": [
+    {
+     "name": "Vitality",
+     "chance": 9.09
+    },
+    {
+     "name": "Magazine Warp",
+     "chance": 9.09
+    },
+    {
+     "name": "Trick Mag",
+     "chance": 9.09
+    },
+    {
+     "name": "Pressure Point",
+     "chance": 9.09
+    },
+    {
+     "name": "Ammo Drum",
+     "chance": 9.09
+    },
+    {
+     "name": "Fast Hands",
+     "chance": 9.09
+    },
+    {
+     "name": "Point Strike",
+     "chance": 9.09
+    },
+    {
+     "name": "Piercing Hit",
+     "chance": 9.09
+    },
+    {
+     "name": "Pistol Gambit",
+     "chance": 9.09
+    },
+    {
+     "name": "Blunderbuss",
+     "chance": 9.09
+    },
+    {
+     "name": "Live Wire",
+     "chance": 9.09
+    }
+   ],
+   "B": [
+    {
+     "name": "Speed Trigger",
+     "chance": 5.56
+    },
+    {
+     "name": "Fast Deflection",
+     "chance": 5.56
+    },
+    {
+     "name": "Rush",
+     "chance": 5.56
+    },
+    {
+     "name": "Target Cracker",
+     "chance": 5.56
+    },
+    {
+     "name": "No Return",
+     "chance": 5.56
+    },
+    {
+     "name": "Serration",
+     "chance": 5.56
+    },
+    {
+     "name": "Hornet Strike",
+     "chance": 5.56
+    },
+    {
+     "name": "Reflex Coil",
+     "chance": 5.56
+    },
+    {
+     "name": "Deep Freeze",
+     "chance": 5.56
+    },
+    {
+     "name": "North Wind",
+     "chance": 5.56
+    },
+    {
+     "name": "Cryo Rounds",
+     "chance": 5.56
+    },
+    {
+     "name": "Hell's Chamber",
+     "chance": 5.56
+    },
+    {
+     "name": "Streamline",
+     "chance": 5.56
+    },
+    {
+     "name": "Shocking Touch",
+     "chance": 5.56
+    },
+    {
+     "name": "Stormbringer",
+     "chance": 5.56
+    },
+    {
+     "name": "Point Blank",
+     "chance": 5.56
+    },
+    {
+     "name": "Fury",
+     "chance": 5.56
+    }
+   ],
+   "C": [
+    {
+     "name": "Rime Rounds",
+     "chance": 7.74
+    },
+    {
+     "name": "Scattering Inferno",
+     "chance": 7.74
+    },
+    {
+     "name": "Meso Y2 Relic",
+     "chance": 7.74
+    },
+    {
+     "name": "Meso K9 Relic",
+     "chance": 7.74
+    },
+    {
+     "name": "Meso S16 Relic",
+     "chance": 7.74
+    },
+    {
+     "name": "Meso V18 Relic",
+     "chance": 7.74
+    },
+    {
+     "name": "Meso V13 Relic",
+     "chance": 7.74
+    },
+    {
+     "name": "Meso A12 Relic",
+     "chance": 7.74
+    },
+    {
+     "name": "Meso D10 Relic",
+     "chance": 7.74
+    },
+    {
+     "name": "Meso V21 Relic",
+     "chance": 7.74
+    }
+   ]
+  }
+ },
+ {
+  "id": "tier3",
+  "title": "Tier 3",
+  "nodes": [
+   "Rosalind (Uranus)",
+   "Nereid (Neptune)",
+   "Oceanum (Pluto)",
+   "Cyath (Eris Mortem)",
+   "Gnathos (Eris Mortem)",
+   "Tikoloshe (Sedna)",
+   "Kelpie (Sedna)"
+  ],
+  "rotations": {
+   "A": [
+    {
+     "name": "Steady Hands",
+     "chance": 14.29
+    },
+    {
+     "name": "Stabilizer",
+     "chance": 14.29
+    },
+    {
+     "name": "Power Throw",
+     "chance": 14.29
+    }
+   ],
+   "B": [
+    {
+     "name": "Meso Y2 Relic",
+     "chance": 9.68
+    },
+    {
+     "name": "Meso K9 Relic",
+     "chance": 9.68
+    },
+    {
+     "name": "Meso S16 Relic",
+     "chance": 9.68
+    },
+    {
+     "name": "Meso V18 Relic",
+     "chance": 9.68
+    },
+    {
+     "name": "Meso V13 Relic",
+     "chance": 9.68
+    },
+    {
+     "name": "Meso A12 Relic",
+     "chance": 9.68
+    },
+    {
+     "name": "Meso D10 Relic",
+     "chance": 9.68
+    },
+    {
+     "name": "Meso V21 Relic",
+     "chance": 9.68
+    },
+    {
+     "name": "Neo C7 Relic",
+     "chance": 3.22
+    },
+    {
+     "name": "Neo C12 Relic",
+     "chance": 3.22
+    },
+    {
+     "name": "Neo Y2 Relic",
+     "chance": 3.22
+    },
+    {
+     "name": "Neo A17 Relic",
+     "chance": 3.22
+    },
+    {
+     "name": "Neo K10 Relic",
+     "chance": 3.22
+    },
+    {
+     "name": "Neo R6 Relic",
+     "chance": 3.22
+    },
+    {
+     "name": "Neo C10 Relic",
+     "chance": 3.22
+    }
+   ],
+   "C": [
+    {
+     "name": "Auto Breach",
+     "chance": 8.6
+    },
+    {
+     "name": "Power Throw",
+     "chance": 8.6
+    },
+    {
+     "name": "Stretch",
+     "chance": 8.6
+    },
+    {
+     "name": "Hell's Chamber",
+     "chance": 8.6
+    },
+    {
+     "name": "Scorch",
+     "chance": 8.6
+    },
+    {
+     "name": "Thermite Rounds",
+     "chance": 8.6
+    },
+    {
+     "name": "Frostbite",
+     "chance": 8.6
+    },
+    {
+     "name": "Frigid Blast",
+     "chance": 8.6
+    },
+    {
+     "name": "Covert Lethality",
+     "chance": 8.6
+    }
+   ]
+  }
+ },
+ {
+  "id": "kuva",
+  "title": "Kuva Fortress",
+  "nodes": [
+   "Pago (Kuva Fortress)"
+  ],
+  "rotations": {
+   "A": [
+    {
+     "name": "Steady Hands",
+     "chance": 13.33
+    },
+    {
+     "name": "Stabilizer",
+     "chance": 13.33
+    },
+    {
+     "name": "Power Throw",
+     "chance": 13.33
+    },
+    {
+     "name": "Stretch",
+     "chance": 13.33
+    }
+   ],
+   "B": [
+    {
+     "name": "Untraceable",
+     "chance": 10
+    },
+    {
+     "name": "Runtime",
+     "chance": 10
+    },
+    {
+     "name": "Scorch",
+     "chance": 10
+    },
+    {
+     "name": "Thermite Rounds",
+     "chance": 10
+    },
+    {
+     "name": "Frostbite",
+     "chance": 10
+    },
+    {
+     "name": "Frigid Blast",
+     "chance": 10
+    },
+    {
+     "name": "Arrow Mutation",
+     "chance": 10
+    },
+    {
+     "name": "Sniper Ammo Mutation",
+     "chance": 10
+    },
+    {
+     "name": "Shotgun Ammo Mutation",
+     "chance": 10
+    },
+    {
+     "name": "Covert Lethality",
+     "chance": 10
+    }
+   ],
+   "C": [
+    {
+     "name": "Meso Y2 Relic",
+     "chance": 9.68
+    },
+    {
+     "name": "Meso K9 Relic",
+     "chance": 9.68
+    },
+    {
+     "name": "Meso S16 Relic",
+     "chance": 9.68
+    },
+    {
+     "name": "Meso V18 Relic",
+     "chance": 9.68
+    },
+    {
+     "name": "Meso V13 Relic",
+     "chance": 9.68
+    },
+    {
+     "name": "Meso A12 Relic",
+     "chance": 9.68
+    },
+    {
+     "name": "Meso D10 Relic",
+     "chance": 9.68
+    },
+    {
+     "name": "Meso V21 Relic",
+     "chance": 9.68
+    },
+    {
+     "name": "Neo C7 Relic",
+     "chance": 3.22
+    },
+    {
+     "name": "Neo C12 Relic",
+     "chance": 3.22
+    },
+    {
+     "name": "Neo Y2 Relic",
+     "chance": 3.22
+    },
+    {
+     "name": "Neo A17 Relic",
+     "chance": 3.22
+    },
+    {
+     "name": "Neo K10 Relic",
+     "chance": 3.22
+    },
+    {
+     "name": "Neo R6 Relic",
+     "chance": 3.22
+    },
+    {
+     "name": "Neo C10 Relic",
+     "chance": 3.22
+    }
+   ]
+  }
+ },
+ {
+  "id": "lua",
+  "title": "Lua",
+  "nodes": [
+   "Pavlov (Lua)"
+  ],
+  "rotations": {
+   "A": [
+    {
+     "name": "Blood Rush",
+     "chance": 12.18
+    },
+    {
+     "name": "Hydraulic Crosshairs",
+     "chance": 12.18
+    },
+    {
+     "name": "Shrapnel Shot",
+     "chance": 12.18
+    },
+    {
+     "name": "Fast Hands",
+     "chance": 12.18
+    },
+    {
+     "name": "Point Strike",
+     "chance": 12.18
+    },
+    {
+     "name": "Piercing Hit",
+     "chance": 12.18
+    },
+    {
+     "name": "Pistol Gambit",
+     "chance": 12.18
+    },
+    {
+     "name": "Gnashing Payara",
+     "chance": 1.29
+    },
+    {
+     "name": "Astral Twilight",
+     "chance": 1.29
+    }
+   ],
+   "B": [
+    {
+     "name": "Focused Defense",
+     "chance": 7.49
+    },
+    {
+     "name": "Catalyzer Link",
+     "chance": 7.49
+    },
+    {
+     "name": "Target Cracker",
+     "chance": 7.49
+    },
+    {
+     "name": "No Return",
+     "chance": 7.49
+    },
+    {
+     "name": "Hornet Strike",
+     "chance": 7.49
+    },
+    {
+     "name": "Reflex Coil",
+     "chance": 7.49
+    },
+    {
+     "name": "Deep Freeze",
+     "chance": 7.49
+    },
+    {
+     "name": "North Wind",
+     "chance": 7.49
+    },
+    {
+     "name": "Cryo Rounds",
+     "chance": 7.49
+    },
+    {
+     "name": "Hell's Chamber",
+     "chance": 7.49
+    },
+    {
+     "name": "Streamline",
+     "chance": 7.49
+    },
+    {
+     "name": "Shocking Touch",
+     "chance": 7.49
+    },
+    {
+     "name": "Stormbringer",
+     "chance": 7.49
+    },
+    {
+     "name": "High Noon",
+     "chance": 1.29
+    },
+    {
+     "name": "Crushing Ruin",
+     "chance": 1.29
+    }
+   ],
+   "C": [
+    {
+     "name": "Failsafe",
+     "chance": 37.94
+    },
+    {
+     "name": "Coiling Viper",
+     "chance": 37.94
+    },
+    {
+     "name": "Rime Rounds",
+     "chance": 11.06
+    },
+    {
+     "name": "Scattering Inferno",
+     "chance": 11.06
+    },
+    {
+     "name": "Cleaving Whirlwind",
+     "chance": 2.01
+    }
+   ]
+  }
+ },
+ {
+  "id": "fornax",
+  "title": "Fornax",
+  "nodes": [
+   "Spy (Fornax)"
+  ],
+  "rotations": {
+   "A": [
+    {
+     "name": "5000X Chips",
+     "chance": 66.66
+    }
+   ],
+   "B": [
+    {
+     "name": "Meso Y2 Relic",
+     "chance": 18.96
+    },
+    {
+     "name": "Meso K9 Relic",
+     "chance": 18.96
+    },
+    {
+     "name": "Meso S16 Relic",
+     "chance": 18.96
+    },
+    {
+     "name": "Meso V18 Relic",
+     "chance": 18.96
+    },
+    {
+     "name": "Meso V13 Relic",
+     "chance": 18.96
+    },
+    {
+     "name": "Meso A12 Relic",
+     "chance": 18.96
+    },
+    {
+     "name": "Meso D10 Relic",
+     "chance": 18.96
+    },
+    {
+     "name": "Meso V21 Relic",
+     "chance": 18.96
+    },
+    {
+     "name": "Neo C7 Relic",
+     "chance": 6.32
+    },
+    {
+     "name": "Neo C12 Relic",
+     "chance": 6.32
+    },
+    {
+     "name": "Neo Y2 Relic",
+     "chance": 6.32
+    },
+    {
+     "name": "Neo A17 Relic",
+     "chance": 6.32
+    },
+    {
+     "name": "Neo K10 Relic",
+     "chance": 6.32
+    },
+    {
+     "name": "Neo R6 Relic",
+     "chance": 6.32
+    },
+    {
+     "name": "Neo C10 Relic",
+     "chance": 6.32
+    }
+   ],
+   "C": [
+    {
+     "name": "Neo A17 Relic",
+     "chance": 11.72
+    },
+    {
+     "name": "Neo K10 Relic",
+     "chance": 11.72
+    },
+    {
+     "name": "Neo R6 Relic",
+     "chance": 11.72
+    },
+    {
+     "name": "Neo C10 Relic",
+     "chance": 11.72
+    },
+    {
+     "name": "10000X Chips",
+     "chance": 10.76
+    },
+    {
+     "name": "Meso Y2 Relic",
+     "chance": 10.76
+    },
+    {
+     "name": "Meso K9 Relic",
+     "chance": 10.76
+    },
+    {
+     "name": "Meso S16 Relic",
+     "chance": 10.76
+    },
+    {
+     "name": "Meso V18 Relic",
+     "chance": 10.76
+    },
+    {
+     "name": "Meso V13 Relic",
+     "chance": 10.76
+    },
+    {
+     "name": "Meso A12 Relic",
+     "chance": 10.76
+    },
+    {
+     "name": "Meso D10 Relic",
+     "chance": 10.76
+    },
+    {
+     "name": "Meso V21 Relic",
+     "chance": 10.76
+    },
+    {
+     "name": "Neo C7 Relic",
+     "chance": 10.76
+    },
+    {
+     "name": "Neo C12 Relic",
+     "chance": 10.76
+    },
+    {
+     "name": "Neo Y2 Relic",
+     "chance": 10.76
+    }
+   ]
+  }
+ },
+ {
+  "id": "venusProxima",
+  "title": "Venus Proxima",
+  "nodes": [
+   "Orvin-Haarc (Venus Proxima)"
+  ],
+  "railjack": true,
+  "rotations": {
+   "A": [
+    {
+     "name": "Swift Mercy",
+     "chance": 16.67
+    },
+    {
+     "name": "Firewall",
+     "chance": 10
+    },
+    {
+     "name": "Power Drain",
+     "chance": 10
+    },
+    {
+     "name": "Hard Reset",
+     "chance": 6.67
+    },
+    {
+     "name": "Malicious Code",
+     "chance": 6.67
+    }
+   ],
+   "B": [
+    {
+     "name": "Lith A14 Relic",
+     "chance": 10
+    },
+    {
+     "name": "Lith G15 Relic",
+     "chance": 10
+    },
+    {
+     "name": "Lith P10 Relic",
+     "chance": 10
+    },
+    {
+     "name": "Lith R6 Relic",
+     "chance": 10
+    },
+    {
+     "name": "Lith S18 Relic",
+     "chance": 10
+    },
+    {
+     "name": "Lith S19 Relic",
+     "chance": 10
+    },
+    {
+     "name": "Lith V12 Relic",
+     "chance": 10
+    }
+   ],
+   "C": []
+  }
+ },
+ {
+  "id": "neptuneProxima",
+  "title": "Neptune Proxima",
+  "nodes": [
+   "Brom Cluster (Neptune Proxima)"
+  ],
+  "railjack": true,
+  "rotations": {
+   "A": [
+    {
+     "name": "Swift Mercy",
+     "chance": 16.67
+    },
+    {
+     "name": "Firewall",
+     "chance": 10
+    },
+    {
+     "name": "Power Drain",
+     "chance": 10
+    },
+    {
+     "name": "Hard Reset",
+     "chance": 6.67
+    },
+    {
+     "name": "Malicious Code",
+     "chance": 6.67
+    }
+   ],
+   "B": [
+    {
+     "name": "Meso A12 Relic",
+     "chance": 9.09
+    },
+    {
+     "name": "Meso D10 Relic",
+     "chance": 9.09
+    },
+    {
+     "name": "Meso K9 Relic",
+     "chance": 9.09
+    },
+    {
+     "name": "Meso S16 Relic",
+     "chance": 9.09
+    },
+    {
+     "name": "Meso V13 Relic",
+     "chance": 9.09
+    },
+    {
+     "name": "Meso V18 Relic",
+     "chance": 9.09
+    },
+    {
+     "name": "Meso V21 Relic",
+     "chance": 9.09
+    },
+    {
+     "name": "Meso Y2 Relic",
+     "chance": 9.09
+    }
+   ],
+   "C": []
+  }
+ },
+ {
+  "id": "plutoProxima",
+  "title": "Pluto Proxima",
+  "nodes": [
+   "Peregrine Axis (Pluto Proxima)"
+  ],
+  "railjack": true,
+  "rotations": {
+   "A": [
+    {
+     "name": "Swift Mercy",
+     "chance": 16.67
+    },
+    {
+     "name": "Firewall",
+     "chance": 10
+    },
+    {
+     "name": "Power Drain",
+     "chance": 10
+    },
+    {
+     "name": "Hard Reset",
+     "chance": 6.67
+    },
+    {
+     "name": "Malicious Code",
+     "chance": 6.67
+    }
+   ],
+   "B": [
+    {
+     "name": "Neo A17 Relic",
+     "chance": 10
+    },
+    {
+     "name": "Neo C10 Relic",
+     "chance": 10
+    },
+    {
+     "name": "Neo C12 Relic",
+     "chance": 10
+    },
+    {
+     "name": "Neo C7 Relic",
+     "chance": 10
+    },
+    {
+     "name": "Neo K10 Relic",
+     "chance": 10
+    },
+    {
+     "name": "Neo R6 Relic",
+     "chance": 10
+    },
+    {
+     "name": "Neo Y2 Relic",
+     "chance": 10
+    }
+   ],
+   "C": []
+  }
+ },
+ {
+  "id": "veilProxima",
+  "title": "Veil Proxima",
+  "nodes": [
+   "Sabmir Cloud (Veil Proxima)"
+  ],
+  "railjack": true,
+  "rotations": {
+   "A": [
+    {
+     "name": "Swift Mercy",
+     "chance": 16.67
+    },
+    {
+     "name": "Firewall",
+     "chance": 10
+    },
+    {
+     "name": "Power Drain",
+     "chance": 10
+    },
+    {
+     "name": "Hard Reset",
+     "chance": 6.67
+    },
+    {
+     "name": "Malicious Code",
+     "chance": 6.67
+    }
+   ],
+   "B": [
+    {
+     "name": "Axi A24 Relic",
+     "chance": 9.09
+    },
+    {
+     "name": "Axi A25 Relic",
+     "chance": 9.09
+    },
+    {
+     "name": "Axi C12 Relic",
+     "chance": 9.09
+    },
+    {
+     "name": "Axi C13 Relic",
+     "chance": 9.09
+    },
+    {
+     "name": "Axi C14 Relic",
+     "chance": 9.09
+    },
+    {
+     "name": "Axi K13 Relic",
+     "chance": 9.09
+    },
+    {
+     "name": "Axi K14 Relic",
+     "chance": 9.09
+    },
+    {
+     "name": "Axi V14 Relic",
+     "chance": 9.09
+    }
+   ],
+   "C": []
+  }
+ }
+]

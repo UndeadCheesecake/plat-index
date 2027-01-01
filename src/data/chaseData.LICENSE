@@ -1,0 +1,18 @@
+chaseData.json and scanNames.json are built by scripts/chase-data.py from two npm packages:
+
+- warframe-public-export-plus (https://github.com/calamity-inc/warframe-public-export-plus,
+  MIT License): Digital Extremes' Public Export with English names. Recipes (what each item,
+  part and refined resource is built from, credits and time), the standing syndicates ask for
+  their blueprints, and the game's own text on where each resource is found.
+- WFCD warframe-items (https://github.com/WFCD/warframe-items, the @wfcd/items npm package,
+  MIT License, Copyright (c) 2017 Kaptard): where blueprints, parts, mods and arcanes drop,
+  from Digital Extremes' published drop tables, and which category an item is in.
+
+Nothing in these files is read from the Warframe wiki.
+
+syndicates.json (rank titles and limits) was written by hand and checked against the same
+export (ExportSyndicates).
+sigils.json (a 32x32 outline of each faction syndicate's emblem, to tell the cards apart on
+the Profile > Syndicates screen) is built by scripts/sigils.py from the emblem pictures the
+Warframe wiki serves under /images/ (CC BY-NC-SA 3.0); only the outline is kept.
+Warframe and its item names are trademarks of Digital Extremes Ltd.

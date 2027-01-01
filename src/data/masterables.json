@@ -1,0 +1,3262 @@
+{
+"Acceltra": [
+"primary",
+8
+],
+"Acceltra Prime": [
+"primary",
+14
+],
+"Ack & Brunt": [
+"melee",
+3
+],
+"Acrid": [
+"secondary",
+7
+],
+"Adarza Kavat": [
+"companion",
+0
+],
+"Aegrit": [
+"secondary",
+11
+],
+"Aeolak": [
+"primary",
+10
+],
+"Afentis": [
+"primary",
+8
+],
+"Afentis Prime": [
+"primary",
+13
+],
+"Afuris": [
+"secondary",
+4
+],
+"Afuris Prime": [
+"secondary",
+12
+],
+"Agkuza": [
+"archwing",
+3
+],
+"Akarius": [
+"secondary",
+8
+],
+"Akarius Prime": [
+"secondary",
+14
+],
+"Akaten": [
+"companion",
+0
+],
+"Akbolto": [
+"secondary",
+8
+],
+"Akbolto Prime": [
+"secondary",
+13
+],
+"Akbronco": [
+"secondary",
+2
+],
+"Akbronco Prime": [
+"secondary",
+10
+],
+"Akjagara": [
+"secondary",
+8
+],
+"Akjagara Prime": [
+"secondary",
+12
+],
+"Aklato": [
+"secondary",
+3
+],
+"Aklex": [
+"secondary",
+4
+],
+"Aklex Prime": [
+"secondary",
+15
+],
+"Akmagnus": [
+"secondary",
+12
+],
+"Akmagnus Prime": [
+"secondary",
+15
+],
+"Aksomati": [
+"secondary",
+9
+],
+"Aksomati Prime": [
+"secondary",
+12
+],
+"Aksondol": [
+"secondary",
+14
+],
+"Akstiletto": [
+"secondary",
+8
+],
+"Akstiletto Prime": [
+"secondary",
+10
+],
+"Akvasto": [
+"secondary",
+8
+],
+"Akvasto Prime": [
+"secondary",
+12
+],
+"Akzani": [
+"secondary",
+4
+],
+"Alternox": [
+"primary",
+8
+],
+"Alternox Prime": [
+"primary",
+13
+],
+"Amanata": [
+"melee",
+2
+],
+"Ambassador": [
+"primary",
+10
+],
+"Amesha": [
+"archwing",
+0
+],
+"Amphis": [
+"melee",
+5
+],
+"Amprex": [
+"primary",
+10
+],
+"Angstrum": [
+"secondary",
+4
+],
+"Anku": [
+"melee",
+3
+],
+"Ankyros": [
+"melee",
+2
+],
+"Ankyros Prime": [
+"melee",
+8
+],
+"Arbucep": [
+"archwing",
+0
+],
+"Arca Plasmor": [
+"primary",
+10
+],
+"Arca Scisco": [
+"secondary",
+10
+],
+"Arca Titron": [
+"melee",
+10
+],
+"Argo & Vel": [
+"melee",
+0
+],
+"Argonak": [
+"primary",
+7
+],
+"Artax": [
+"companion",
+0
+],
+"Arum Spinosa": [
+"melee",
+11
+],
+"Ash": [
+"warframe",
+0
+],
+"Ash Prime": [
+"warframe",
+0
+],
+"Astilla": [
+"primary",
+10
+],
+"Astilla Prime": [
+"primary",
+14
+],
+"Athodai": [
+"secondary",
+10
+],
+"Athodai Prime": [
+"secondary",
+14
+],
+"Atlas": [
+"warframe",
+0
+],
+"Atlas Prime": [
+"warframe",
+0
+],
+"Atomos": [
+"secondary",
+5
+],
+"Atterax": [
+"melee",
+5
+],
+"Attica": [
+"primary",
+7
+],
+"Ax-52": [
+"primary",
+12
+],
+"Azima": [
+"secondary",
+6
+],
+"Azothane": [
+"melee",
+0
+],
+"Bad Baby": [
+"secondary",
+0
+],
+"Balla": [
+"melee",
+0
+],
+"Ballistica": [
+"secondary",
+2
+],
+"Ballistica Prime": [
+"secondary",
+14
+],
+"Banshee": [
+"warframe",
+0
+],
+"Banshee Prime": [
+"warframe",
+0
+],
+"Baruuk": [
+"warframe",
+0
+],
+"Baruuk Prime": [
+"warframe",
+0
+],
+"Basmu": [
+"primary",
+11
+],
+"Batoten": [
+"companion",
+0
+],
+"Battacor": [
+"primary",
+10
+],
+"Baza": [
+"primary",
+7
+],
+"Baza Prime": [
+"primary",
+10
+],
+"Bhaira Hound": [
+"companion",
+0
+],
+"Bo": [
+"melee",
+0
+],
+"Bo Prime": [
+"melee",
+5
+],
+"Boar": [
+"primary",
+2
+],
+"Boar Prime": [
+"primary",
+11
+],
+"Boltace": [
+"melee",
+4
+],
+"Bolto": [
+"secondary",
+7
+],
+"Boltor": [
+"primary",
+2
+],
+"Boltor Prime": [
+"primary",
+13
+],
+"Bonewidow": [
+"archwing",
+0
+],
+"Brakk": [
+"secondary",
+6
+],
+"Braton": [
+"primary",
+0
+],
+"Braton Prime": [
+"primary",
+8
+],
+"Braton Vandal": [
+"primary",
+4
+],
+"Broken Scepter": [
+"melee",
+7
+],
+"Broken War": [
+"melee",
+10
+],
+"Bronco": [
+"secondary",
+0
+],
+"Bronco Prime": [
+"secondary",
+4
+],
+"Brysko": [
+"warframe",
+0
+],
+"Bubonico": [
+"primary",
+13
+],
+"Burst Laser": [
+"companion",
+0
+],
+"Burst Laser Prime": [
+"companion",
+0
+],
+"Burston": [
+"primary",
+0
+],
+"Burston Prime": [
+"primary",
+12
+],
+"Buzlok": [
+"primary",
+11
+],
+"Cadus": [
+"melee",
+4
+],
+"Caliban": [
+"warframe",
+0
+],
+"Caliban Prime": [
+"warframe",
+0
+],
+"Cantare": [
+"secondary",
+10
+],
+"Carmine Penta": [
+"primary",
+6
+],
+"Carrier": [
+"companion",
+0
+],
+"Carrier Prime": [
+"companion",
+0
+],
+"Cassowar": [
+"melee",
+5
+],
+"Castanas": [
+"secondary",
+3
+],
+"Catabolyst": [
+"secondary",
+11
+],
+"Catchmoon": [
+"secondary",
+0
+],
+"Caustacyst": [
+"melee",
+7
+],
+"Cedo": [
+"primary",
+8
+],
+"Cedo Prime": [
+"primary",
+15
+],
+"Centaur": [
+"archwing",
+8
+],
+"Ceramic Dagger": [
+"melee",
+3
+],
+"Cerata": [
+"melee",
+7
+],
+"Cernos": [
+"primary",
+6
+],
+"Cernos Prime": [
+"primary",
+12
+],
+"Cestra": [
+"secondary",
+4
+],
+"Ceti Lacera": [
+"melee",
+12
+],
+"Chesa Kubrow": [
+"companion",
+0
+],
+"Chroma": [
+"warframe",
+0
+],
+"Chroma Prime": [
+"warframe",
+0
+],
+"Cinta": [
+"primary",
+6
+],
+"Citrine": [
+"warframe",
+0
+],
+"Citrine Prime": [
+"warframe",
+0
+],
+"Cobra & Crane": [
+"melee",
+10
+],
+"Cobra & Crane Prime": [
+"melee",
+14
+],
+"Coda Bassocyst": [
+"primary",
+17
+],
+"Coda Bubonico": [
+"primary",
+17
+],
+"Coda Catabolyst": [
+"secondary",
+17
+],
+"Coda Caustacyst": [
+"melee",
+17
+],
+"Coda Hema": [
+"primary",
+17
+],
+"Coda Hirudo": [
+"melee",
+17
+],
+"Coda Mire": [
+"melee",
+17
+],
+"Coda Motovore": [
+"melee",
+17
+],
+"Coda Pathocyst": [
+"melee",
+17
+],
+"Coda Pox": [
+"secondary",
+17
+],
+"Coda Sporothrix": [
+"primary",
+17
+],
+"Coda Synapse": [
+"primary",
+17
+],
+"Coda Tysis": [
+"secondary",
+17
+],
+"Convectrix": [
+"primary",
+7
+],
+"Corinth": [
+"primary",
+8
+],
+"Corinth Prime": [
+"primary",
+14
+],
+"Cortege": [
+"archwing",
+14
+],
+"Corufell": [
+"melee",
+8
+],
+"Corufell Prime": [
+"melee",
+16
+],
+"Corvas": [
+"archwing",
+1
+],
+"Corvas Prime": [
+"archwing",
+14
+],
+"Crescent Vulpaphyla": [
+"companion",
+0
+],
+"Cronus": [
+"melee",
+0
+],
+"Cryotra": [
+"companion",
+0
+],
+"Cyanex": [
+"secondary",
+8
+],
+"Cyath": [
+"melee",
+0
+],
+"Cycron": [
+"secondary",
+8
+],
+"Cyngas": [
+"archwing",
+4
+],
+"Cyte-09": [
+"warframe",
+0
+],
+"Dabormu": [
+"melee",
+14
+],
+"Dagath": [
+"warframe",
+0
+],
+"Daikyu": [
+"primary",
+10
+],
+"Daikyu Prime": [
+"primary",
+15
+],
+"Dakra Prime": [
+"melee",
+10
+],
+"Dante": [
+"warframe",
+0
+],
+"Dark Dagger": [
+"melee",
+2
+],
+"Dark Split-Sword": [
+"melee",
+0
+],
+"Dark Sword": [
+"melee",
+8
+],
+"Deconstructor": [
+"companion",
+0
+],
+"Deconstructor Prime": [
+"companion",
+0
+],
+"Dehtat": [
+"melee",
+0
+],
+"Dera": [
+"primary",
+4
+],
+"Dera Vandal": [
+"primary",
+7
+],
+"Despair": [
+"secondary",
+4
+],
+"Destreza": [
+"melee",
+7
+],
+"Destreza Prime": [
+"melee",
+10
+],
+"Deth Machine Rifle": [
+"companion",
+0
+],
+"Deth Machine Rifle Prime": [
+"companion",
+0
+],
+"Dethcube": [
+"companion",
+0
+],
+"Dethcube Prime": [
+"companion",
+0
+],
+"Detron": [
+"secondary",
+6
+],
+"Dex Dakra": [
+"melee",
+6
+],
+"Dex Furis": [
+"secondary",
+10
+],
+"Dex Nikana": [
+"melee",
+8
+],
+"Dex Sybaris": [
+"primary",
+7
+],
+"Diriga": [
+"companion",
+0
+],
+"Djinn": [
+"companion",
+0
+],
+"Dokrahm": [
+"melee",
+0
+],
+"Dorma Hound": [
+"companion",
+0
+],
+"Dorrclave": [
+"melee",
+8
+],
+"Dragon Nikana": [
+"melee",
+8
+],
+"Drakgoon": [
+"primary",
+5
+],
+"Dread": [
+"primary",
+5
+],
+"Dual Cestra": [
+"secondary",
+7
+],
+"Dual Cleavers": [
+"melee",
+5
+],
+"Dual Coda Torxica": [
+"secondary",
+17
+],
+"Dual Decurion": [
+"archwing",
+1
+],
+"Dual Ether": [
+"melee",
+8
+],
+"Dual Heat Swords": [
+"melee",
+3
+],
+"Dual Ichor": [
+"melee",
+6
+],
+"Dual Kamas": [
+"melee",
+1
+],
+"Dual Kamas Prime": [
+"melee",
+8
+],
+"Dual Keres": [
+"melee",
+7
+],
+"Dual Keres Prime": [
+"melee",
+14
+],
+"Dual Raza": [
+"melee",
+6
+],
+"Dual Skana": [
+"melee",
+0
+],
+"Dual Toxocyst": [
+"secondary",
+11
+],
+"Dual Viciss": [
+"melee",
+14
+],
+"Dual Zoren": [
+"melee",
+2
+],
+"Dual Zoren Prime": [
+"melee",
+13
+],
+"Edun": [
+"melee",
+0
+],
+"Efv-5 Jupiter": [
+"primary",
+14
+],
+"Efv-8 Mars": [
+"secondary",
+14
+],
+"Ekhein": [
+"melee",
+10
+],
+"Elytron": [
+"archwing",
+0
+],
+"Ember": [
+"warframe",
+0
+],
+"Ember Prime": [
+"warframe",
+0
+],
+"Embolist": [
+"secondary",
+9
+],
+"Endura": [
+"melee",
+7
+],
+"Enkaus": [
+"primary",
+12
+],
+"Epitaph": [
+"secondary",
+8
+],
+"Epitaph Prime": [
+"secondary",
+14
+],
+"Equinox": [
+"warframe",
+0
+],
+"Equinox Prime": [
+"warframe",
+0
+],
+"Ether Daggers": [
+"melee",
+6
+],
+"Ether Reaper": [
+"melee",
+4
+],
+"Ether Sword": [
+"melee",
+7
+],
+"Euphona Prime": [
+"secondary",
+14
+],
+"Evensong": [
+"primary",
+10
+],
+"Excalibur": [
+"warframe",
+0
+],
+"Excalibur Prime": [
+"warframe",
+0
+],
+"Excalibur Umbra": [
+"warframe",
+0
+],
+"Exergis": [
+"primary",
+8
+],
+"Falcor": [
+"melee",
+8
+],
+"Fang": [
+"melee",
+0
+],
+"Fang Prime": [
+"melee",
+10
+],
+"Felarx": [
+"primary",
+14
+],
+"Ferrox": [
+"primary",
+14
+],
+"Feverspine": [
+"secondary",
+0
+],
+"Flatbelly": [
+"secondary",
+0
+],
+"Fluctus": [
+"archwing",
+2
+],
+"Flux Rifle": [
+"primary",
+6
+],
+"Follie": [
+"warframe",
+0
+],
+"Fragor": [
+"melee",
+2
+],
+"Fragor Prime": [
+"melee",
+12
+],
+"Frost": [
+"warframe",
+0
+],
+"Frost Prime": [
+"warframe",
+0
+],
+"Fulmin": [
+"primary",
+8
+],
+"Fulmin Prime": [
+"primary",
+12
+],
+"Furax": [
+"melee",
+5
+],
+"Furax Wraith": [
+"melee",
+9
+],
+"Furis": [
+"secondary",
+1
+],
+"Fusilai": [
+"secondary",
+7
+],
+"Galariak Prime": [
+"melee",
+14
+],
+"Galatine": [
+"melee",
+3
+],
+"Galatine Prime": [
+"melee",
+13
+],
+"Galvacord": [
+"melee",
+6
+],
+"Gammacor": [
+"secondary",
+2
+],
+"Gara": [
+"warframe",
+0
+],
+"Gara Prime": [
+"warframe",
+0
+],
+"Garuda": [
+"warframe",
+0
+],
+"Garuda Prime": [
+"warframe",
+0
+],
+"Gauss": [
+"warframe",
+0
+],
+"Gauss Prime": [
+"warframe",
+0
+],
+"Gazal Machete": [
+"melee",
+5
+],
+"Gaze": [
+"secondary",
+0
+],
+"Ghoulsaw": [
+"melee",
+7
+],
+"Glaive": [
+"melee",
+1
+],
+"Glaive Prime": [
+"melee",
+10
+],
+"Glaxion": [
+"primary",
+8
+],
+"Glaxion Vandal": [
+"primary",
+12
+],
+"Gorgon": [
+"primary",
+3
+],
+"Gorgon Wraith": [
+"primary",
+7
+],
+"Gotva Prime": [
+"primary",
+14
+],
+"Grakata": [
+"primary",
+5
+],
+"Gram": [
+"melee",
+2
+],
+"Gram Prime": [
+"melee",
+14
+],
+"Grattler": [
+"archwing",
+4
+],
+"Grendel": [
+"warframe",
+0
+],
+"Grendel Prime": [
+"warframe",
+0
+],
+"Grimoire": [
+"secondary",
+10
+],
+"Grinlok": [
+"primary",
+7
+],
+"Guandao": [
+"melee",
+4
+],
+"Guandao Prime": [
+"melee",
+12
+],
+"Gunsen": [
+"melee",
+8
+],
+"Gunsen Prime": [
+"melee",
+12
+],
+"Gyre": [
+"warframe",
+0
+],
+"Gyre Prime": [
+"warframe",
+0
+],
+"Haalvu": [
+"primary",
+14
+],
+"Halikar": [
+"melee",
+7
+],
+"Halikar Wraith": [
+"melee",
+13
+],
+"Harmony": [
+"melee",
+10
+],
+"Harpak": [
+"primary",
+7
+],
+"Harrow": [
+"warframe",
+0
+],
+"Harrow Prime": [
+"warframe",
+0
+],
+"Hate": [
+"melee",
+8
+],
+"Heat Dagger": [
+"melee",
+3
+],
+"Heat Sword": [
+"melee",
+3
+],
+"Hec Hound": [
+"companion",
+0
+],
+"Hek": [
+"primary",
+4
+],
+"Heliocor": [
+"melee",
+9
+],
+"Helios": [
+"companion",
+0
+],
+"Helios Prime": [
+"companion",
+0
+],
+"Helminth Charger": [
+"companion",
+0
+],
+"Helstrum": [
+"companion",
+0
+],
+"Hema": [
+"primary",
+7
+],
+"Hespar": [
+"melee",
+12
+],
+"Higasa": [
+"primary",
+2
+],
+"Hikou": [
+"secondary",
+2
+],
+"Hikou Prime": [
+"secondary",
+4
+],
+"Hildryn": [
+"warframe",
+0
+],
+"Hildryn Prime": [
+"warframe",
+0
+],
+"Hind": [
+"primary",
+0
+],
+"Hirudo": [
+"melee",
+7
+],
+"Huras Kubrow": [
+"companion",
+0
+],
+"Hydroid": [
+"warframe",
+0
+],
+"Hydroid Prime": [
+"warframe",
+0
+],
+"Hystrix": [
+"secondary",
+7
+],
+"Hystrix Prime": [
+"secondary",
+12
+],
+"Ignis": [
+"primary",
+5
+],
+"Ignis Wraith": [
+"primary",
+9
+],
+"Imperator": [
+"archwing",
+0
+],
+"Imperator Vandal": [
+"archwing",
+5
+],
+"Inaros": [
+"warframe",
+0
+],
+"Inaros Prime": [
+"warframe",
+0
+],
+"Innodem": [
+"melee",
+14
+],
+"Itzal": [
+"archwing",
+0
+],
+"Ivara": [
+"warframe",
+0
+],
+"Ivara Prime": [
+"warframe",
+0
+],
+"Jade": [
+"warframe",
+0
+],
+"Jat Kittag": [
+"melee",
+5
+],
+"Jat Kusar": [
+"melee",
+11
+],
+"Javlok": [
+"primary",
+7
+],
+"Jaw Sword": [
+"melee",
+0
+],
+"Kama": [
+"melee",
+1
+],
+"Karak": [
+"primary",
+1
+],
+"Karak Wraith": [
+"primary",
+7
+],
+"Karyst": [
+"melee",
+6
+],
+"Karyst Prime": [
+"melee",
+12
+],
+"Kaszas": [
+"archwing",
+4
+],
+"Keratinos": [
+"melee",
+9
+],
+"Kesheg": [
+"melee",
+7
+],
+"Kestrel": [
+"melee",
+0
+],
+"Kestrel Prime": [
+"melee",
+11
+],
+"Khora": [
+"warframe",
+0
+],
+"Khora Prime": [
+"warframe",
+0
+],
+"Knell": [
+"secondary",
+10
+],
+"Knell Prime": [
+"secondary",
+14
+],
+"Knux": [
+"archwing",
+7
+],
+"Kogake": [
+"melee",
+2
+],
+"Kogake Prime": [
+"melee",
+10
+],
+"Kohm": [
+"primary",
+5
+],
+"Kohmak": [
+"secondary",
+5
+],
+"Komorex": [
+"primary",
+8
+],
+"Kompressa": [
+"secondary",
+8
+],
+"Kompressa Prime": [
+"secondary",
+13
+],
+"Korrudo": [
+"melee",
+9
+],
+"Korumm": [
+"melee",
+13
+],
+"Koumei": [
+"warframe",
+0
+],
+"Kraken": [
+"secondary",
+0
+],
+"Kreska": [
+"melee",
+6
+],
+"Krohkur": [
+"melee",
+9
+],
+"Kronen": [
+"melee",
+3
+],
+"Kronen Prime": [
+"melee",
+13
+],
+"Kronsh": [
+"melee",
+0
+],
+"Kullervo": [
+"warframe",
+0
+],
+"Kullervo Prime": [
+"warframe",
+0
+],
+"Kulstar": [
+"secondary",
+5
+],
+"Kunai": [
+"secondary",
+0
+],
+"Kuva Ayanga": [
+"archwing",
+13
+],
+"Kuva Brakk": [
+"secondary",
+13
+],
+"Kuva Bramma": [
+"primary",
+15
+],
+"Kuva Chakkhurr": [
+"primary",
+15
+],
+"Kuva Drakgoon": [
+"primary",
+13
+],
+"Kuva Ghoulsaw": [
+"melee",
+13
+],
+"Kuva Grattler": [
+"archwing",
+15
+],
+"Kuva Hek": [
+"primary",
+15
+],
+"Kuva Hind": [
+"primary",
+15
+],
+"Kuva Karak": [
+"primary",
+13
+],
+"Kuva Kohm": [
+"primary",
+13
+],
+"Kuva Kraken": [
+"secondary",
+15
+],
+"Kuva Nukor": [
+"secondary",
+13
+],
+"Kuva Ogris": [
+"primary",
+15
+],
+"Kuva Quartakk": [
+"primary",
+13
+],
+"Kuva Seer": [
+"secondary",
+15
+],
+"Kuva Shildeg": [
+"melee",
+13
+],
+"Kuva Sobek": [
+"primary",
+15
+],
+"Kuva Tonkor": [
+"primary",
+13
+],
+"Kuva Twin Stubbas": [
+"secondary",
+13
+],
+"Kuva Zarr": [
+"primary",
+15
+],
+"Lacera": [
+"melee",
+7
+],
+"Lacerten": [
+"companion",
+0
+],
+"Laetum": [
+"secondary",
+14
+],
+"Lambeo Moa": [
+"companion",
+0
+],
+"Lanka": [
+"primary",
+10
+],
+"Larkspur": [
+"archwing",
+8
+],
+"Larkspur Prime": [
+"archwing",
+8
+],
+"Laser Rifle": [
+"companion",
+0
+],
+"Lato": [
+"secondary",
+0
+],
+"Lato Prime": [
+"secondary",
+14
+],
+"Lato Vandal": [
+"secondary",
+7
+],
+"Latron": [
+"primary",
+0
+],
+"Latron Prime": [
+"primary",
+10
+],
+"Latron Wraith": [
+"primary",
+7
+],
+"Lavos": [
+"warframe",
+0
+],
+"Lavos Prime": [
+"warframe",
+0
+],
+"Lecta": [
+"melee",
+0
+],
+"Lenz": [
+"primary",
+8
+],
+"Lesion": [
+"melee",
+9
+],
+"Lex": [
+"secondary",
+3
+],
+"Lex Prime": [
+"secondary",
+8
+],
+"Limbo": [
+"warframe",
+0
+],
+"Limbo Prime": [
+"warframe",
+0
+],
+"Loki": [
+"warframe",
+0
+],
+"Loki Prime": [
+"warframe",
+0
+],
+"Machete": [
+"melee",
+1
+],
+"Machete Wraith": [
+"melee",
+11
+],
+"Mag": [
+"warframe",
+0
+],
+"Mag Prime": [
+"warframe",
+0
+],
+"Magistar": [
+"melee",
+1
+],
+"Magnus": [
+"secondary",
+10
+],
+"Magnus Prime": [
+"secondary",
+14
+],
+"Mandonel": [
+"archwing",
+10
+],
+"Mara Detron": [
+"secondary",
+9
+],
+"Marelok": [
+"secondary",
+7
+],
+"Masseter": [
+"melee",
+8
+],
+"Masseter Prime": [
+"melee",
+14
+],
+"Mausolon": [
+"archwing",
+14
+],
+"Medjay Predasite": [
+"companion",
+0
+],
+"Mesa": [
+"warframe",
+0
+],
+"Mesa Prime": [
+"warframe",
+0
+],
+"Mewan": [
+"melee",
+0
+],
+"Mios": [
+"melee",
+8
+],
+"Mirage": [
+"warframe",
+0
+],
+"Mirage Prime": [
+"warframe",
+0
+],
+"Mire": [
+"melee",
+5
+],
+"Miter": [
+"primary",
+6
+],
+"Mk1-Bo": [
+"melee",
+0
+],
+"Mk1-Braton": [
+"primary",
+0
+],
+"Mk1-Furax": [
+"melee",
+0
+],
+"Mk1-Furis": [
+"secondary",
+0
+],
+"Mk1-Kunai": [
+"secondary",
+0
+],
+"Mk1-Paris": [
+"primary",
+0
+],
+"Mk1-Strun": [
+"primary",
+0
+],
+"Morgha": [
+"archwing",
+15
+],
+"Multron": [
+"companion",
+3
+],
+"Mutalist Cernos": [
+"primary",
+7
+],
+"Mutalist Quanta": [
+"primary",
+2
+],
+"Nagantaka": [
+"primary",
+9
+],
+"Nagantaka Prime": [
+"primary",
+12
+],
+"Nami Skyla": [
+"melee",
+2
+],
+"Nami Skyla Prime": [
+"melee",
+11
+],
+"Nami Solo": [
+"melee",
+6
+],
+"Narin": [
+"warframe",
+0
+],
+"Nataruk": [
+"primary",
+0
+],
+"Nautilus": [
+"companion",
+0
+],
+"Nautilus Prime": [
+"companion",
+0
+],
+"Needlenose": [
+"secondary",
+0
+],
+"Nekros": [
+"warframe",
+0
+],
+"Nekros Prime": [
+"warframe",
+0
+],
+"Nepheri": [
+"melee",
+13
+],
+"Nezha": [
+"warframe",
+0
+],
+"Nezha Prime": [
+"warframe",
+0
+],
+"Nidus": [
+"warframe",
+0
+],
+"Nidus Prime": [
+"warframe",
+0
+],
+"Nikana": [
+"melee",
+4
+],
+"Nikana Prime": [
+"melee",
+12
+],
+"Ninkondi": [
+"melee",
+8
+],
+"Ninkondi Prime": [
+"melee",
+14
+],
+"Nokko": [
+"warframe",
+0
+],
+"Nova": [
+"warframe",
+0
+],
+"Nova Prime": [
+"warframe",
+0
+],
+"Nukor": [
+"secondary",
+4
+],
+"Nunchasa": [
+"primary",
+14
+],
+"Nychus Moa": [
+"companion",
+0
+],
+"Nyx": [
+"warframe",
+0
+],
+"Nyx Prime": [
+"warframe",
+0
+],
+"Oberon": [
+"warframe",
+0
+],
+"Oberon Prime": [
+"warframe",
+0
+],
+"Obex": [
+"melee",
+4
+],
+"Octavia": [
+"warframe",
+0
+],
+"Octavia Prime": [
+"warframe",
+0
+],
+"Ocucor": [
+"secondary",
+8
+],
+"Odonata": [
+"archwing",
+0
+],
+"Odonata Prime": [
+"archwing",
+0
+],
+"Ogris": [
+"primary",
+9
+],
+"Ohma": [
+"melee",
+8
+],
+"Okina": [
+"melee",
+5
+],
+"Okina Prime": [
+"melee",
+12
+],
+"Oloro Moa": [
+"companion",
+0
+],
+"Onorix": [
+"archwing",
+1
+],
+"Onos": [
+"secondary",
+14
+],
+"Ooltha": [
+"melee",
+0
+],
+"Opticor": [
+"primary",
+14
+],
+"Opticor Vandal": [
+"primary",
+14
+],
+"Oraxia": [
+"warframe",
+0
+],
+"Orion & Sirius": [
+"warframe",
+0
+],
+"Orthos": [
+"melee",
+2
+],
+"Orthos Prime": [
+"melee",
+12
+],
+"Orvius": [
+"melee",
+5
+],
+"Oxylus": [
+"companion",
+0
+],
+"Pandero": [
+"secondary",
+8
+],
+"Pandero Prime": [
+"secondary",
+14
+],
+"Pangolin Prime": [
+"melee",
+14
+],
+"Pangolin Sword": [
+"melee",
+3
+],
+"Panthera": [
+"primary",
+7
+],
+"Panthera Prime": [
+"primary",
+14
+],
+"Panzer Vulpaphyla": [
+"companion",
+0
+],
+"Para Moa": [
+"companion",
+0
+],
+"Paracesis": [
+"melee",
+10
+],
+"Paracyst": [
+"primary",
+7
+],
+"Paris": [
+"primary",
+0
+],
+"Paris Prime": [
+"primary",
+8
+],
+"Pathocyst": [
+"melee",
+9
+],
+"Pennant": [
+"melee",
+7
+],
+"Penta": [
+"primary",
+6
+],
+"Perigale": [
+"primary",
+8
+],
+"Perigale Prime": [
+"primary",
+14
+],
+"Phaedra": [
+"archwing",
+3
+],
+"Phage": [
+"primary",
+11
+],
+"Phantasma": [
+"primary",
+9
+],
+"Phantasma Prime": [
+"primary",
+14
+],
+"Pharaoh Predasite": [
+"companion",
+0
+],
+"Phenmor": [
+"primary",
+14
+],
+"Plague Keewar": [
+"melee",
+0
+],
+"Plague Kripath": [
+"melee",
+0
+],
+"Plasma Sword": [
+"melee",
+4
+],
+"Plinx": [
+"secondary",
+6
+],
+"Pox": [
+"secondary",
+9
+],
+"Praedos": [
+"melee",
+14
+],
+"Pride": [
+"melee",
+14
+],
+"Prime Laser Rifle": [
+"companion",
+0
+],
+"Prisma Angstrum": [
+"secondary",
+8
+],
+"Prisma Burst Laser": [
+"companion",
+0
+],
+"Prisma Dual Cleavers": [
+"melee",
+9
+],
+"Prisma Dual Decurions": [
+"archwing",
+1
+],
+"Prisma Gorgon": [
+"primary",
+11
+],
+"Prisma Grakata": [
+"primary",
+11
+],
+"Prisma Grinlok": [
+"primary",
+11
+],
+"Prisma Lenz": [
+"primary",
+12
+],
+"Prisma Machete": [
+"melee",
+7
+],
+"Prisma Obex": [
+"melee",
+10
+],
+"Prisma Ohma": [
+"melee",
+12
+],
+"Prisma Shade": [
+"companion",
+0
+],
+"Prisma Skana": [
+"melee",
+8
+],
+"Prisma Tetra": [
+"primary",
+4
+],
+"Prisma Twin Gremlins": [
+"secondary",
+11
+],
+"Prisma Veritux": [
+"archwing",
+8
+],
+"Proboscis Cernos": [
+"primary",
+15
+],
+"Protea": [
+"warframe",
+0
+],
+"Protea Prime": [
+"warframe",
+0
+],
+"Prova": [
+"melee",
+3
+],
+"Prova Vandal": [
+"melee",
+8
+],
+"Pulmonars": [
+"melee",
+11
+],
+"Pupacyst": [
+"melee",
+7
+],
+"Purgator 1": [
+"primary",
+14
+],
+"Pyrana": [
+"secondary",
+12
+],
+"Pyrana Prime": [
+"secondary",
+13
+],
+"Qorvex": [
+"warframe",
+0
+],
+"Quanta": [
+"primary",
+4
+],
+"Quanta Vandal": [
+"primary",
+10
+],
+"Quartakk": [
+"primary",
+10
+],
+"Quassus": [
+"melee",
+8
+],
+"Quassus Prime": [
+"melee",
+13
+],
+"Quatz": [
+"secondary",
+9
+],
+"Quellor": [
+"primary",
+12
+],
+"Rabvee": [
+"melee",
+0
+],
+"Rain & Shine": [
+"melee",
+14
+],
+"Raksa Kubrow": [
+"companion",
+0
+],
+"Rakta Ballistica": [
+"secondary",
+6
+],
+"Rakta Cernos": [
+"primary",
+12
+],
+"Rakta Dark Dagger": [
+"melee",
+8
+],
+"Rathbone": [
+"archwing",
+6
+],
+"Rattleguts": [
+"secondary",
+0
+],
+"Rauta": [
+"primary",
+8
+],
+"Rauta Prime": [
+"primary",
+14
+],
+"Reaper Prime": [
+"melee",
+10
+],
+"Reconifex": [
+"primary",
+14
+],
+"Redeemer": [
+"melee",
+4
+],
+"Redeemer Prime": [
+"melee",
+10
+],
+"Revenant": [
+"warframe",
+0
+],
+"Revenant Prime": [
+"warframe",
+0
+],
+"Rhino": [
+"warframe",
+0
+],
+"Rhino Prime": [
+"warframe",
+0
+],
+"Riot-848": [
+"secondary",
+14
+],
+"Ripkas": [
+"melee",
+5
+],
+"Rubico": [
+"primary",
+6
+],
+"Rubico Prime": [
+"primary",
+12
+],
+"Rumblejack": [
+"melee",
+8
+],
+"Runway": [
+"secondary",
+0
+],
+"Ruvox": [
+"melee",
+14
+],
+"Sagek Prime": [
+"secondary",
+14
+],
+"Sahasa Kubrow": [
+"companion",
+0
+],
+"Sampotes": [
+"melee",
+0
+],
+"Sancti Castanas": [
+"secondary",
+10
+],
+"Sancti Magistar": [
+"melee",
+8
+],
+"Sancti Tigris": [
+"primary",
+12
+],
+"Sarofang": [
+"melee",
+8
+],
+"Sarofang Prime": [
+"melee",
+16
+],
+"Sarpa": [
+"melee",
+8
+],
+"Saryn": [
+"warframe",
+0
+],
+"Saryn Prime": [
+"warframe",
+0
+],
+"Scindo": [
+"melee",
+2
+],
+"Scindo Prime": [
+"melee",
+8
+],
+"Scoliac": [
+"melee",
+6
+],
+"Scourge": [
+"primary",
+6
+],
+"Scourge Prime": [
+"primary",
+14
+],
+"Scyotid": [
+"secondary",
+12
+],
+"Secura Dual Cestra": [
+"secondary",
+10
+],
+"Secura Lecta": [
+"melee",
+8
+],
+"Secura Penta": [
+"primary",
+12
+],
+"Seer": [
+"secondary",
+0
+],
+"Sepfahn": [
+"melee",
+0
+],
+"Sepulcrum": [
+"secondary",
+14
+],
+"Serro": [
+"melee",
+6
+],
+"Sevagoth": [
+"warframe",
+0
+],
+"Sevagoth Prime": [
+"warframe",
+0
+],
+"Shade": [
+"companion",
+0
+],
+"Shade Prime": [
+"companion",
+0
+],
+"Shaku": [
+"melee",
+10
+],
+"Shedu": [
+"primary",
+13
+],
+"Sheev": [
+"melee",
+5
+],
+"Sibear": [
+"melee",
+6
+],
+"Sicarus": [
+"secondary",
+3
+],
+"Sicarus Prime": [
+"secondary",
+14
+],
+"Sigma & Octantis": [
+"melee",
+10
+],
+"Silva & Aegis": [
+"melee",
+0
+],
+"Silva & Aegis Prime": [
+"melee",
+12
+],
+"Simulor": [
+"primary",
+5
+],
+"Sirius & Orion": [
+"warframe",
+0
+],
+"Sirocco": [
+"primary",
+0
+],
+"Skana": [
+"melee",
+0
+],
+"Skana Prime": [
+"melee",
+12
+],
+"Skiajati": [
+"melee",
+11
+],
+"Slaytra": [
+"melee",
+13
+],
+"Sly Vulpaphyla": [
+"companion",
+0
+],
+"Smeeta Kavat": [
+"companion",
+0
+],
+"Snipetron": [
+"primary",
+0
+],
+"Snipetron Vandal": [
+"primary",
+5
+],
+"Sobek": [
+"primary",
+7
+],
+"Soma": [
+"primary",
+6
+],
+"Soma Prime": [
+"primary",
+7
+],
+"Sonicor": [
+"secondary",
+2
+],
+"Spectra": [
+"secondary",
+4
+],
+"Spectra Vandal": [
+"secondary",
+10
+],
+"Spinnerex": [
+"melee",
+12
+],
+"Spira": [
+"secondary",
+8
+],
+"Spira Prime": [
+"secondary",
+10
+],
+"Sporothrix": [
+"primary",
+13
+],
+"Stahlta": [
+"primary",
+10
+],
+"Staticor": [
+"secondary",
+10
+],
+"Steflos": [
+"primary",
+8
+],
+"Steflos Prime": [
+"primary",
+15
+],
+"Stinger": [
+"companion",
+0
+],
+"Stradavar": [
+"primary",
+8
+],
+"Stradavar Prime": [
+"primary",
+12
+],
+"Stropha": [
+"melee",
+10
+],
+"Strun": [
+"primary",
+1
+],
+"Strun Prime": [
+"primary",
+14
+],
+"Strun Wraith": [
+"primary",
+10
+],
+"Stubba": [
+"secondary",
+7
+],
+"Stug": [
+"secondary",
+2
+],
+"Styanax": [
+"warframe",
+0
+],
+"Styanax Prime": [
+"warframe",
+0
+],
+"Sun & Moon": [
+"melee",
+0
+],
+"Sunika Kubrow": [
+"companion",
+0
+],
+"Supra": [
+"primary",
+12
+],
+"Supra Vandal": [
+"primary",
+14
+],
+"Sweeper": [
+"companion",
+0
+],
+"Sweeper Prime": [
+"companion",
+0
+],
+"Syam": [
+"melee",
+0
+],
+"Sybaris": [
+"primary",
+5
+],
+"Sybaris Prime": [
+"primary",
+12
+],
+"Sydon": [
+"melee",
+5
+],
+"Synapse": [
+"primary",
+11
+],
+"Synoid Gammacor": [
+"secondary",
+7
+],
+"Synoid Heliocor": [
+"melee",
+11
+],
+"Synoid Simulor": [
+"primary",
+12
+],
+"Tak & Lug": [
+"melee",
+9
+],
+"Talons": [
+"secondary",
+8
+],
+"Tatsu": [
+"melee",
+7
+],
+"Tatsu Prime": [
+"melee",
+14
+],
+"Taxon": [
+"companion",
+0
+],
+"Tazicor": [
+"companion",
+3
+],
+"Tekko": [
+"melee",
+6
+],
+"Tekko Prime": [
+"melee",
+12
+],
+"Telos Akbolto": [
+"secondary",
+11
+],
+"Telos Boltace": [
+"melee",
+11
+],
+"Telos Boltor": [
+"primary",
+12
+],
+"Temple": [
+"warframe",
+0
+],
+"Tenet Agendus": [
+"melee",
+14
+],
+"Tenet Arca Plasmor": [
+"primary",
+16
+],
+"Tenet Cycron": [
+"secondary",
+14
+],
+"Tenet Detron": [
+"secondary",
+16
+],
+"Tenet Diplos": [
+"secondary",
+16
+],
+"Tenet Envoy": [
+"primary",
+16
+],
+"Tenet Exec": [
+"melee",
+16
+],
+"Tenet Ferrox": [
+"primary",
+16
+],
+"Tenet Flux Rifle": [
+"primary",
+16
+],
+"Tenet Glaxion": [
+"primary",
+16
+],
+"Tenet Grigori": [
+"melee",
+14
+],
+"Tenet Livia": [
+"melee",
+14
+],
+"Tenet Plinx": [
+"secondary",
+6
+],
+"Tenet Quanta": [
+"primary",
+16
+],
+"Tenet Spirex": [
+"secondary",
+14
+],
+"Tenet Tetra": [
+"primary",
+16
+],
+"Tenora": [
+"primary",
+10
+],
+"Tenora Prime": [
+"primary",
+14
+],
+"Tetra": [
+"primary",
+3
+],
+"Thalys": [
+"melee",
+12
+],
+"Thornbak": [
+"primary",
+0
+],
+"Tiberon": [
+"primary",
+10
+],
+"Tiberon Prime": [
+"primary",
+14
+],
+"Tigris": [
+"primary",
+7
+],
+"Tigris Prime": [
+"primary",
+13
+],
+"Tipedo": [
+"melee",
+3
+],
+"Tipedo Prime": [
+"melee",
+10
+],
+"Titania": [
+"warframe",
+0
+],
+"Titania Prime": [
+"warframe",
+0
+],
+"Tombfinger": [
+"secondary",
+0
+],
+"Tonbo": [
+"melee",
+3
+],
+"Tonkkatt": [
+"melee",
+9
+],
+"Tonkor": [
+"primary",
+5
+],
+"Torid": [
+"primary",
+4
+],
+"Trinity": [
+"warframe",
+0
+],
+"Trinity Prime": [
+"warframe",
+0
+],
+"Trumna": [
+"primary",
+13
+],
+"Trumna Prime": [
+"primary",
+15
+],
+"Twin Basolk": [
+"melee",
+7
+],
+"Twin Grakatas": [
+"secondary",
+9
+],
+"Twin Gremlins": [
+"secondary",
+5
+],
+"Twin Kohmak": [
+"secondary",
+10
+],
+"Twin Krohkur": [
+"melee",
+10
+],
+"Twin Rogga": [
+"secondary",
+9
+],
+"Twin Vipers": [
+"secondary",
+5
+],
+"Twin Vipers Wraith": [
+"secondary",
+7
+],
+"Tysis": [
+"secondary",
+9
+],
+"Uriel": [
+"warframe",
+0
+],
+"Vadarya Prime": [
+"primary",
+15
+],
+"Valkyr": [
+"warframe",
+0
+],
+"Valkyr Prime": [
+"warframe",
+0
+],
+"Vasca Kavat": [
+"companion",
+0
+],
+"Vastilok": [
+"melee",
+9
+],
+"Vasto": [
+"secondary",
+4
+],
+"Vasto Prime": [
+"secondary",
+10
+],
+"Vauban": [
+"warframe",
+0
+],
+"Vauban Prime": [
+"warframe",
+0
+],
+"Vaykor Hek": [
+"primary",
+12
+],
+"Vaykor Marelok": [
+"secondary",
+10
+],
+"Vaykor Sydon": [
+"melee",
+11
+],
+"Vectis": [
+"primary",
+2
+],
+"Vectis Prime": [
+"primary",
+14
+],
+"Veldt": [
+"primary",
+8
+],
+"Velocitus": [
+"archwing",
+0
+],
+"Velox": [
+"secondary",
+8
+],
+"Velox Prime": [
+"secondary",
+13
+],
+"Venato": [
+"melee",
+9
+],
+"Venato Prime": [
+"melee",
+14
+],
+"Venka": [
+"melee",
+4
+],
+"Venka Prime": [
+"melee",
+14
+],
+"Verdilac": [
+"melee",
+13
+],
+"Verglas": [
+"companion",
+0
+],
+"Verglas Prime": [
+"companion",
+0
+],
+"Vericres": [
+"melee",
+8
+],
+"Veritux": [
+"archwing",
+0
+],
+"Vesper 77": [
+"secondary",
+14
+],
+"Vinquibus": [
+"primary",
+14
+],
+"Viper": [
+"secondary",
+4
+],
+"Viper Wraith": [
+"secondary",
+4
+],
+"Vitrica": [
+"melee",
+13
+],
+"Vitrica Prime": [
+"melee",
+17
+],
+"Vizier Predasite": [
+"companion",
+0
+],
+"Voidrig": [
+"archwing",
+0
+],
+"Volnus": [
+"melee",
+9
+],
+"Volnus Prime": [
+"melee",
+14
+],
+"Volt": [
+"warframe",
+0
+],
+"Volt Prime": [
+"warframe",
+0
+],
+"Vondar": [
+"primary",
+14
+],
+"Voruna": [
+"warframe",
+0
+],
+"Voruna Prime": [
+"warframe",
+0
+],
+"Vulcax": [
+"companion",
+14
+],
+"Vulkar": [
+"primary",
+3
+],
+"Vulkar Wraith": [
+"primary",
+7
+],
+"Vulklok": [
+"companion",
+0
+],
+"War": [
+"melee",
+10
+],
+"War Prime": [
+"melee",
+15
+],
+"Wisp": [
+"warframe",
+0
+],
+"Wisp Prime": [
+"warframe",
+0
+],
+"Wolf Sledge": [
+"melee",
+7
+],
+"Wrath": [
+"melee",
+14
+],
+"Wukong": [
+"warframe",
+0
+],
+"Wukong Prime": [
+"warframe",
+0
+],
+"Wyrm": [
+"companion",
+0
+],
+"Wyrm Prime": [
+"companion",
+0
+],
+"Xaku": [
+"warframe",
+0
+],
+"Xaku Prime": [
+"warframe",
+0
+],
+"Xoris": [
+"melee",
+4
+],
+"Yareli": [
+"warframe",
+0
+],
+"Yareli Prime": [
+"warframe",
+0
+],
+"Zakti": [
+"secondary",
+10
+],
+"Zakti Prime": [
+"secondary",
+14
+],
+"Zarr": [
+"primary",
+7
+],
+"Zenistar": [
+"melee",
+6
+],
+"Zenith": [
+"primary",
+10
+],
+"Zephyr": [
+"warframe",
+0
+],
+"Zephyr Prime": [
+"warframe",
+0
+],
+"Zhuge": [
+"primary",
+10
+],
+"Zhuge Prime": [
+"primary",
+14
+],
+"Zylok": [
+"secondary",
+6
+],
+"Zylok Prime": [
+"secondary",
+13
+],
+"Zymos": [
+"secondary",
+11
+]
+}

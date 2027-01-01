@@ -1,0 +1,6 @@
+wikiPages.json is built by scripts/wiki-pages.py from names in the app and in WFCD warframe-items
+(https://github.com/WFCD/warframe-items, MIT License, Copyright (c) 2017 Kaptard), checked
+against the page titles in the Warframe wiki's published sitemap
+(https://wiki.warframe.com/images/sitemaps/NS_0-0.xml.gz, named in its robots.txt).
+Only page titles are kept, no text or pictures from the wiki.
+Warframe and its item names are trademarks of Digital Extremes Ltd.

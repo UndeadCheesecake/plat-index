@@ -1,0 +1,98 @@
+[package]
+name = "plat-index"
+version = "0.9.15"
+description = "Live Warframe world state tracker"
+edition = "2021"
+license = "GPL-3.0-only"
+
+[lib]
+name = "plat_index_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-opener = "2"
+tauri-plugin-notification = "2"
+tauri-plugin-single-instance = "2"
+# Updates from GitHub releases (src/updater.rs). Without "zip": the AppImage and installer come as they are.
+tauri-plugin-updater = { version = "2.14", default-features = false, features = ["rustls-tls", "system-proxy"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "gzip", "json"] }
+tokio = { version = "1", features = ["fs", "sync", "time", "macros"] }
+# Relic reward screen: OCR in pure Rust (models in resources/ocr), and reading screenshots.
+ocrs = "0.14"
+rten = "0.28"
+rten-imageproc = "0.28"
+rten-tensor = "0.28"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+# warframe.market's status (Online, Online in game, Invisible) is set over its WebSocket, which has
+# to stay open for the status to hold (src/wfm_status.rs).
+tokio-tungstenite = { version = "0.26", default-features = false, features = ["connect", "rustls-tls-webpki-roots"] }
+futures-util = { version = "0.3", default-features = false, features = ["sink", "std"] }
+
+# The warframe.market sign-in for selling is kept in the system keychain (src/selling.rs):
+# Secret Service on Linux (libdbus built in, so the AppImage needs nothing extra), Credential Manager on Windows.
+[target.'cfg(target_os = "linux")'.dependencies.keyring]
+version = "3.6"
+features = ["sync-secret-service", "crypto-rust", "vendored"]
+[target.'cfg(windows)'.dependencies.keyring]
+version = "3.6"
+features = ["windows-native"]
+[target.'cfg(not(any(target_os = "linux", windows)))'.dependencies.keyring]
+version = "3.6"
+features = ["apple-native"]
+
+# Linux only: WebKitGTK settings, and the page-process crash and hang guard (src/linux.rs).
+# libc: dlsym for the GStreamer version in diagnostics; already in the tree through Tauri.
+[target.'cfg(target_os = "linux")'.dependencies]
+webkit2gtk = { version = "3.1", features = ["v2_40"] }
+libc = "0.2"
+# Copies the Warframe window for the relic reward scan (pure Rust X11 client, no system library).
+x11rb = "0.14"
+# The relic overlay window: override-redirect so it shows above the game (already in the tree through Tauri).
+gtk = "0.19"
+
+# Windows only: register the app's notification identity, and send a test toast that reports errors.
+[target.'cfg(windows)'.dependencies]
+# Copies the Warframe window for the inventory and relic scans on Windows.
+xcap = "0.10"
+winreg = "0.55"
+tauri-winrt-notification = "0.8"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+
+
+# The OCR is unusably slow unoptimized; keep it fast in debug builds (tauri dev) too.
+[profile.dev.package.ocrs]
+opt-level = 3
+[profile.dev.package.rten]
+opt-level = 3
+[profile.dev.package.rten-base]
+opt-level = 3
+[profile.dev.package.rten-gemm]
+opt-level = 3
+[profile.dev.package.rten-imageproc]
+opt-level = 3
+[profile.dev.package.rten-onnx]
+opt-level = 3
+[profile.dev.package.rten-parallel]
+opt-level = 3
+[profile.dev.package.rten-sequence]
+opt-level = 3
+[profile.dev.package.rten-shape-inference]
+opt-level = 3
+[profile.dev.package.rten-simd]
+opt-level = 3
+[profile.dev.package.rten-tensor]
+opt-level = 3
+[profile.dev.package.rten-vecmath]
+opt-level = 3
+[profile.dev.package.image]
+opt-level = 3

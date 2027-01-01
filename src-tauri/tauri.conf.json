@@ -1,0 +1,63 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Plat Index",
+  "version": "0.9.15",
+  "identifier": "app.worldscope.desktop",
+  "build": {
+    "beforeDevCommand": "pnpm dev",
+    "devUrl": "http://localhost:1430",
+    "beforeBuildCommand": "pnpm build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Plat Index",
+        "width": 1180,
+        "height": 800,
+        "minWidth": 720,
+        "minHeight": 480
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' data: https://content.warframe.com https://browse.wf https://cdn.warframestat.us https://wiki.warframe.com https://warframe.market; style-src 'self' 'unsafe-inline'"
+    },
+    "enableGTKAppId": true
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "appimage",
+      "deb",
+      "nsis"
+    ],
+    "category": "Game",
+    "shortDescription": "Live Warframe world state tracker",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.png",
+      "icons/icon.ico"
+    ],
+    "linux": {
+      "appimage": {
+        "bundleMediaFramework": true
+      }
+    },
+    "resources": {
+      "resources/ocr/text-detection.onnx": "ocr/text-detection.onnx",
+      "resources/ocr/text-recognition.onnx": "ocr/text-recognition.onnx",
+      "../THIRD_PARTY_NOTICES.txt": "THIRD_PARTY_NOTICES.txt"
+    }
+  },
+  "plugins": {
+    "updater": {
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEVERDVBOUM2NjNFQTIyOUQKUldTZEl1cGp4cW5WN1pFWk9lbzkyNmxGYVRtdTcyNXRRQkQvdGE3RWVkUVhOM1NYbmVIMzVjdzgK",
+      "endpoints": [
+        "https://github.com/UndeadCheesecake/plat-index/releases/latest/download/latest.json"
+      ],
+      "requireSignedVersion": true
+    }
+  }
+}
